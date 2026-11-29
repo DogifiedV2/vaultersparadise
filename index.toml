@@ -3377,16 +3377,16 @@ file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/ab
 hash = "5819a5a5517f2b2cf3177734820b78658f20db5695744da402e68432b30e6a67"
 
 [[files]]
-file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/archivist/archivist_vfx.png"
-hash = "63e355efde071fe88fefba1b729212d17de81f42bef769e089292a405fd59cde"
-
-[[files]]
 file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/borrowedtime/borrowed_time_vfx.png"
 hash = "b526287ddf69ffea363d987fba4d2c332f8ee8c6c5984744452d477f42ff7b20"
 
 [[files]]
 file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/bramble/bramble_vfx.png"
 hash = "de9a2bd43031aea5ba032f9d965502ee5523e76550c8667961de19decee259e1"
+
+[[files]]
+file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/cosmicmatrix/cosmicmatrix_vfx.png"
+hash = "ad3d80f5339e3fcf545de5d94c9487f311c7e2da6ee86af9e0bafea1d1d79648"
 
 [[files]]
 file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/herald/herald_vfx.png"
@@ -4086,7 +4086,7 @@ hash = "e3cc18f36f5e12cb3fa0733ec8d80e56f1711089e588e02fb2b551a1b8c53e57"
 
 [[files]]
 file = "config/the_vault/entity_groups.json"
-hash = "2b0640f48427fcc69b4c6f2dcbe44a664ce8352d6d700489818c21b7c186718f"
+hash = "b9f56273c58b4b2d75d70c7c255f04bc0d08c781509ffa607e5cff6f6c8f5e42"
 
 [[files]]
 file = "config/the_vault/entity_hitbox_offsets.json"
@@ -13338,11 +13338,11 @@ hash = "240bab02e1bd5621eca3de23358521ec28a3c80eeafb00d28d4666603985e59f"
 
 [[files]]
 file = "config/the_vault/gen/1.0/structures/vault/starts/tenos_athenaeum.nbt"
-hash = "dbdfe3b5e4851781eccb3017fbda530f38744a2e1d316ef79f440f0924a909bb"
+hash = "6dbd5b0a9a79147a8a97eb5c40052521af1b46027c40d4269c4c267969a869d5"
 
 [[files]]
 file = "config/the_vault/gen/1.0/structures/vault/starts/tenos_athenaeum_exit.nbt"
-hash = "df9cb27b36774516db313e05fc633855db513e256aa98f5f30f98b2b186a34e4"
+hash = "0534eb1175fec42bafd5b6a4ec14d77b42887c8e5456938baa98ea35aa392abb"
 
 [[files]]
 file = "config/the_vault/gen/1.0/structures/vault/starts/time_trial_hourglass.nbt"
@@ -21499,7 +21499,7 @@ hash = "2e5800269e07ffc0ded6046d637de6b2b91de61838024c54eb3b2ee67394be8a"
 
 [[files]]
 file = "mods/the_vault-1.18.2-3.21.76.jar"
-hash = "32e36a4a4889c6b44b05883ffbb8658a3ccc3dbec947b671b9bb4cbae8bd5496"
+hash = "46b44664a07147e2709b4574d86c96c85d24c0ab1dd140ef35a1492c3d8e6e44"
 
 [[files]]
 file = "mods/thermal_expansion-1.18.2-9.2.2.24.jar"
