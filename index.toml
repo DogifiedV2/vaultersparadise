@@ -3397,6 +3397,10 @@ file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/ke
 hash = "52873f96515131075996c02482dce6cf70f9c1d19aff454bde59c482b8180a3f"
 
 [[files]]
+file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/obsidianbrute/obsidianbrute_vfx.png"
+hash = "b3083319f13a64c741169f12f807773f4c6fab874c356a3b621977272ca5d149"
+
+[[files]]
 file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/pumpking/pumpking_vfx.png"
 hash = "d51f324102de9e084fd2ab243a5025263e58b40f506d28495e06e02f3ae4e0aa"
 
@@ -4082,7 +4086,7 @@ hash = "e3cc18f36f5e12cb3fa0733ec8d80e56f1711089e588e02fb2b551a1b8c53e57"
 
 [[files]]
 file = "config/the_vault/entity_groups.json"
-hash = "b9f56273c58b4b2d75d70c7c255f04bc0d08c781509ffa607e5cff6f6c8f5e42"
+hash = "599e705869d3632e9d96470afabf80d3f6ccf7e357b8db344a0e46df61ad4338"
 
 [[files]]
 file = "config/the_vault/entity_hitbox_offsets.json"
@@ -4138,7 +4142,7 @@ hash = "884c6db414924475a7ea3b96c58a4c37dfb12615df0dc8f569900ff266d53783"
 
 [[files]]
 file = "config/the_vault/fishing/ponds.json"
-hash = "566bd5bca6177ae9a2bdc51c460d1044cc0745a68028cf37085890a988af9deb"
+hash = "ecb81fa8a386d50ddabf5a171d5eacfdaf7515310e1dd73f752177e85c2fe2bd"
 
 [[files]]
 file = "config/the_vault/fishing/traders.json"
@@ -13305,6 +13309,14 @@ file = "config/the_vault/gen/1.0/structures/vault/starts/idona_ravine_exit.nbt"
 hash = "8cc103f798e52c26466013a252723ce9ec99acd6db55ab00ad433e9d6d6a2b65"
 
 [[files]]
+file = "config/the_vault/gen/1.0/structures/vault/starts/idona_titans_heart.nbt"
+hash = "79b9c3c1aa30d07a72674c3485174c92365b83e49a8f2d0f50d5009c0c134d81"
+
+[[files]]
+file = "config/the_vault/gen/1.0/structures/vault/starts/idona_titans_heart_exit.nbt"
+hash = "03f326572b544f4d854196bf20808326c64aef91a3082a4de61b5810c45a3868"
+
+[[files]]
 file = "config/the_vault/gen/1.0/structures/vault/starts/personal_vault_start1.nbt"
 hash = "1a4758ca5b0005143e87e1b77a9ced03f4a51b9ecf52487c112ea84454089b59"
 
@@ -17425,6 +17437,10 @@ file = "config/the_vault/gen/1.0/themes/classic_vault_idona_ravine.json"
 hash = "1da3d718b71fa4c56ad01a4ef0237ae52734f943e48ffef2aee39fa18754bd8d"
 
 [[files]]
+file = "config/the_vault/gen/1.0/themes/classic_vault_idona_titans_heart.json"
+hash = "c80022dd39cd8bc1e1435e02b1f1826d6675891fb29e7e83693313b469a660a2"
+
+[[files]]
 file = "config/the_vault/gen/1.0/themes/classic_vault_intermediary.json"
 hash = "f0d326ffb1373f8eb8dea01f397da8185a7e4122820b6e2c52aad1900fff05f4"
 
@@ -17722,11 +17738,11 @@ hash = "98af2dbba69ef2df5e951b0fd74233093de94cb208ebadcb82b4df377102a536"
 
 [[files]]
 file = "config/the_vault/gen/templates.json"
-hash = "389c2ee361a159adfd8aa6318330bbdcc793dde5c611f5eab9bcabab964c0c13"
+hash = "ced118f42ce767061c19e96fe1e5b8735f6b1ea611a28e41062932a7691f71d1"
 
 [[files]]
 file = "config/the_vault/gen/themes.json"
-hash = "aaa5059ece917a02744a1f1fff7cd233648f34efeda348cba516013d1d33c6cc"
+hash = "b8edb204b917cbf6d8a149fd27f91efe37989d95259a40c10d2263d6f7f5093b"
 
 [[files]]
 file = "config/the_vault/god_shop.json"
@@ -21495,7 +21511,7 @@ hash = "2e5800269e07ffc0ded6046d637de6b2b91de61838024c54eb3b2ee67394be8a"
 
 [[files]]
 file = "mods/the_vault-1.18.2-3.21.77.jar"
-hash = "8625db756f93b7d8571b4854bbbbc86921a9bbc8f94eb9ad1c9321d9bbc9bcf2"
+hash = "c52267af40653c52686b944104df609a5c0eed1944ed7f4a7bbffac384f99d99"
 
 [[files]]
 file = "mods/thermal_expansion-1.18.2-9.2.2.24.jar"

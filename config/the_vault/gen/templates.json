@@ -11642,6 +11642,22 @@
         "type": "structure",
         "path": "config/the_vault/gen/1.0/structures/vault/rooms/omega/garden1.nbt"
       }
+    },
+    {
+      "id": "the_vault:vault/starts/idona_titans_heart",
+      "name": "The Titan's Heart",
+      "1.0": {
+        "type": "structure",
+        "path": "config/the_vault/gen/1.0/structures/vault/starts/idona_titans_heart.nbt"
+      }
+    },
+    {
+      "id": "the_vault:vault/starts/idona_titans_heart_exit",
+      "name": "The Titan's Heart Exit",
+      "1.0": {
+        "type": "structure",
+        "path": "config/the_vault/gen/1.0/structures/vault/starts/idona_titans_heart_exit.nbt"
+      }
     }
   ]
 }

@@ -585,6 +585,12 @@
       "name": "The Sea",
       "color": 3054534,
       "1.0": "config/the_vault/gen/1.0/themes/sea/sea_vault.json"
+    },
+    {
+      "id": "the_vault:classic_vault_idona_titans_heart",
+      "name": "The Titan's Heart",
+      "color": 15221292,
+      "1.0": "config/the_vault/gen/1.0/themes/classic_vault_idona_titans_heart.json"
     }
   ]
 }
