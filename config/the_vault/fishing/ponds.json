@@ -104,7 +104,8 @@
   "block_liquids": {
     "minecraft:water": "WATER",
     "minecraft:lava": "LAVA",
-    "the_vault:void_liquid": "VOID"
+    "the_vault:void_liquid": "VOID",
+    "decorative_blocks:thatch": "WATER"
   },
   "theme_liquids": {
     "the_vault:classic_vault_ice": {
