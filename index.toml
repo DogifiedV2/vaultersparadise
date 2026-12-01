@@ -18321,6 +18321,10 @@ file = "mods/TweakergeCompat-0.1.1+mc1.18.2.jar"
 hash = "c7797101075fc846cbf97efead7dfa51910d55b3f7d580c704d3948a36ec882f"
 
 [[files]]
+file = "mods/VH-Accelerator-1.3.0.jar"
+hash = "ccc7f0af1fe1ccf1f0167c9c678991a6a4e0c032569a46cc7cba8186307a643f"
+
+[[files]]
 file = "mods/VaultLootBeams-1.18.2-1.0.0.jar"
 hash = "678ac6b833a85c129302a2982e572291f6e75f4eb2955d0a207c954d80e47861"
 
@@ -18976,11 +18980,6 @@ hash = "2f9b6cecd93c3d2f2490071067771f5c7d352cad31132b4025399a90cb6e4224"
 [[files]]
 file = "mods/vaultintegrations-1.18.2-1.0.16.jar"
 hash = "cd3ea5cf09514aad1f5f7dbf32ba6fe9089848ba90b5912a45b91ae7c8ed9d99"
-
-[[files]]
-file = "mods/vh-accelerator.pw.toml"
-hash = "08b4429b1b0cf497998ac0154226a307acc1df54c8ac0670a4fda201924bcfcc"
-metafile = true
 
 [[files]]
 file = "mods/vh-hitman-0.3.3.jar"
