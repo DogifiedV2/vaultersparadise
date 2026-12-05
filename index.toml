@@ -4026,7 +4026,7 @@ hash = "48da9ce1db34c82af6730660f9bed384c58633fb1313c63dcb3f423f164598bf"
 
 [[files]]
 file = "config/the_vault/christmas_event.json"
-hash = "f3f4d2834b1aae165dbb21e8a1714209a0e14986c04133e10b15e0efae49a61d"
+hash = "4ded9c93b8c891ff9b2df868a766da2ed4b675cfcee8b87cbba6efca22f2715a"
 
 [[files]]
 file = "config/the_vault/colors.json"
@@ -4839,6 +4839,10 @@ hash = "734ae115fff3fc151885df6ecdc1b01e72a2cbb3be0c40453b0802e9995cf3c6"
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/champion_loot_lvl50.json"
 hash = "08c4bc937afeb825481623831a9452f4d7bbd2564c15552ce92555e01d6e3eb9"
+
+[[files]]
+file = "config/the_vault/gen/1.0/loot_tables/christmas_crackers.json"
+hash = "97545c2d42cc4e68c270bde71df946b2e0614abb7fd8f985b268ac77d890737b"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/coin_pile_0.json"
@@ -17962,7 +17966,7 @@ hash = "b0a5aa8a79f3bb56b94bad34ccebf0adc102f7fcc658f1f3c23badac1e4b4ba5"
 
 [[files]]
 file = "config/the_vault/gen/loot_tables.json"
-hash = "4c7538294bb7c4f6e7b480e462c8788f6512f3e94c50174131123c760ddb9b54"
+hash = "8f8c83b62b2fa89bd31cb601b66e4338baf5ffc215db7879791d88537258e260"
 
 [[files]]
 file = "config/the_vault/gen/palettes.json"
@@ -18754,7 +18758,7 @@ hash = "3f6c36aa2649eec6036488055cde562bda373012fe85641febbc19c73a086cad"
 
 [[files]]
 file = "config/the_vault/vault_modifiers.json"
-hash = "a157f3e141994eb5217193a2aaef0222fe28eb9e5475b914f2ade1dff8edd741"
+hash = "328794acfb831f2982ec6efc7e9482496aced26d891ebfc42ce835814cede855"
 
 [[files]]
 file = "config/the_vault/vault_necklace.json"
@@ -21759,7 +21763,7 @@ hash = "2e5800269e07ffc0ded6046d637de6b2b91de61838024c54eb3b2ee67394be8a"
 
 [[files]]
 file = "mods/the_vault-1.18.2-3.21.77.jar"
-hash = "16d0d3a6e782ac9da526ca1adfcede6a890f54f9be7bb464ae84d3dd22ecf1f2"
+hash = "e2e4afed610fdd731d953a9ff29980a7ca07eb594427ca7faabd8e894a242bd0"
 
 [[files]]
 file = "mods/thermal_expansion-1.18.2-9.2.2.24.jar"

@@ -2,6 +2,14 @@
   "TIME_ZONE": "Europe/Brussels",
   "START": "2026-12-12T00:00",
   "END": "2027-01-07T00:00",
+  "CHEST_ORNAMENT_CHANCE": 0.15,
+  "CHEST_ORNAMENT_MIN": 1,
+  "CHEST_ORNAMENT_MAX": 2,
+  "MOB_ORNAMENT_CHANCE": 0.02,
+  "ORNAMENT_SOFT_CAP": 30,
+  "ORNAMENT_AFTER_SOFT_CAP_RATE": 0.33,
+  "ORNAMENT_HARD_CAP": 65,
+  "STOCKING_STUFFER_MULTIPLIER": 2.0,
   "YULE_OBJECTIVES": [
     "monolith",
     "elixir",
@@ -9,5 +17,136 @@
     "bingo",
     "scavenger_bingo",
     "rune_boss"
+  ],
+  "YULE_MODIFIER_OFFERS": 4,
+  "YULE_CATALYST_OFFERS": 2,
+  "YULE_CHRISTMAS_OFFERS": 2,
+  "YULE_MODIFIERS": [
+    {
+      "modifier": "the_vault:item_quantity",
+      "price": 4
+    },
+    {
+      "modifier": "the_vault:fuller_chests",
+      "price": 5
+    },
+    {
+      "modifier": "the_vault:bountiful_chests",
+      "price": 10
+    },
+    {
+      "modifier": "the_vault:item_rarity",
+      "price": 4
+    },
+    {
+      "modifier": "the_vault:pristine",
+      "price": 7
+    },
+    {
+      "modifier": "the_vault:blessed_chests",
+      "price": 10
+    },
+    {
+      "modifier": "the_vault:more_souls",
+      "price": 5
+    },
+    {
+      "modifier": "the_vault:serendipitous",
+      "price": 7
+    },
+    {
+      "modifier": "the_vault:catalyst_cache",
+      "price": 5
+    },
+    {
+      "modifier": "the_vault:more_experience",
+      "price": 5
+    },
+    {
+      "modifier": "the_vault:swift",
+      "price": 3
+    },
+    {
+      "modifier": "the_vault:cooldown_down",
+      "price": 5
+    },
+    {
+      "modifier": "the_vault:energizing",
+      "price": 4
+    },
+    {
+      "modifier": "the_vault:lucky",
+      "price": 4
+    }
+  ],
+  "YULE_CATALYSTS": [
+    {
+      "modifier": "the_vault:more_mobs_cata",
+      "price": 6
+    },
+    {
+      "modifier": "the_vault:phoenix",
+      "price": 12
+    },
+    {
+      "modifier": "the_vault:xp_gain",
+      "price": 5
+    },
+    {
+      "modifier": "the_vault:soul_boost",
+      "price": 5
+    },
+    {
+      "modifier": "the_vault:extended",
+      "price": 4
+    }
+  ],
+  "YULE_CHRISTMAS_MODIFIERS": [
+    {
+      "modifier": "the_vault:stocking_stuffer",
+      "price": 6
+    },
+    {
+      "modifier": "the_vault:yuletide_cheer",
+      "price": 6
+    },
+    {
+      "modifier": "the_vault:snowbound",
+      "price": 5
+    },
+    {
+      "modifier": "the_vault:christmas_crackers",
+      "price": 7
+    },
+    {
+      "modifier": "the_vault:naughty_list",
+      "price": 8
+    }
+  ],
+  "YULE_BACKPACKS": [
+    {
+      "model": "the_vault:backpacks/santa_sack",
+      "price": 150
+    },
+    {
+      "model": "the_vault:backpacks/snow_globe",
+      "price": 150
+    },
+    {
+      "model": "the_vault:backpacks/grand_bauble",
+      "price": 150
+    },
+    {
+      "model": "the_vault:backpacks/toy_drum",
+      "price": 100
+    },
+    {
+      "model": "the_vault:backpacks/elf_plush",
+      "price": 100
+    },
+    {
+      "model": "the_vault:backpacks/festive_sweater",
+      "price": 75
+    }
   ]
 }

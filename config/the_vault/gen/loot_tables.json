@@ -436,6 +436,11 @@
       "1.0": "config/the_vault/gen/1.0/loot_tables/gem_embers.json"
     },
     {
+      "id": "the_vault:christmas_crackers",
+      "name": "Christmas Crackers",
+      "1.0": "config/the_vault/gen/1.0/loot_tables/christmas_crackers.json"
+    },
+    {
       "id": "the_vault:brazier_crate_50",
       "name": "Bronze table",
       "1.0": "config/the_vault/gen/1.0/loot_tables/brazier_crate_50.json"
