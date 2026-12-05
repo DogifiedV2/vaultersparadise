@@ -593,7 +593,9 @@
   },
   "TOOL_MODEL_ROLLS": {
     "SPECIAL": [
-      "the_vault:gear/tool/clockwork_pick"
+      "the_vault:gear/tool/clockwork_pick",
+      "the_vault:gear/tool/stormwatch_pick",
+      "the_vault:gear/tool/titanheart_pick"
     ],
     "COMMON": [
       "the_vault:gear/tool/pipe_wrench"
