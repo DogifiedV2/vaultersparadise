@@ -76,7 +76,34 @@
     "capacity_per_extra_player": 0.5,
     "champion": "cosmic_matrix",
     "enemy_scale_band": "cosmic_matrix",
-    "finale_ticks": 140
+    "finale_ticks": 140,
+    "rod_fill_seconds": 10,
+    "strike": {
+      "enabled": true,
+      "min_charge": 200,
+      "slow_seconds": 15.0,
+      "fast_seconds": 5.0,
+      "floor_seconds": 3.0,
+      "tell_ticks": 24,
+      "radius": 2.5,
+      "damage": 36.0,
+      "max_health_share": 0.9
+    },
+    "rod_wave": {
+      "mobs": 6,
+      "mobs_per_extra_player": 2,
+      "min_distance": 6.0,
+      "max_distance": 12.0,
+      "delay_ticks": 30
+    },
+    "per_lit_rod": {
+      "strike_faster": 0.08,
+      "enemy_strength": 0.1
+    },
+    "spill": {
+      "share": 0.35,
+      "spark_lifetime_seconds": 6
+    }
   },
   "endless": {
     "first_surge_seconds": 600,
