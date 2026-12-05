@@ -4856,6 +4856,186 @@
       "id": "the_vault:vault/rooms/arcane_resource_rooms",
       "name": "Arcane Resource Rooms",
       "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/arcane_resource_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/abyssal_trench_common_rooms",
+      "name": "abyssal_trench_common_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/abyssal_trench_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/abyssal_trench_rooms",
+      "name": "abyssal_trench_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/abyssal_trench_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/abyssal_trench_starts",
+      "name": "abyssal_trench_starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/abyssal_trench_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/abyssal_trench_tunnels",
+      "name": "abyssal_trench_tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/abyssal_trench_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/mire_common_rooms",
+      "name": "mire_common_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/mire_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/mire_rooms",
+      "name": "mire_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/mire_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/mire_starts",
+      "name": "mire_starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/mire_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/mire_tunnels",
+      "name": "mire_tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/mire_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/ossuary_common_rooms",
+      "name": "ossuary_common_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/ossuary_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/ossuary_rooms",
+      "name": "ossuary_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/ossuary_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/ossuary_starts",
+      "name": "ossuary_starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/ossuary_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/ossuary_tunnels",
+      "name": "ossuary_tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/ossuary_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/lantern_court_common_rooms",
+      "name": "lantern_court_common_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/lantern_court_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/lantern_court_rooms",
+      "name": "lantern_court_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/lantern_court_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/lantern_court_starts",
+      "name": "lantern_court_starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/lantern_court_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/lantern_court_tunnels",
+      "name": "lantern_court_tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/lantern_court_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/redwood_common_rooms",
+      "name": "redwood_common_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/redwood_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/redwood_rooms",
+      "name": "redwood_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/redwood_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/redwood_starts",
+      "name": "redwood_starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/redwood_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/redwood_tunnels",
+      "name": "redwood_tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/redwood_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/neon_common_rooms",
+      "name": "neon_common_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/neon_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/neon_rooms",
+      "name": "neon_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/neon_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/neon_starts",
+      "name": "neon_starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/neon_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/neon_tunnels",
+      "name": "neon_tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/neon_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/nest_common_rooms",
+      "name": "nest_common_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/nest_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/nest_rooms",
+      "name": "nest_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/nest_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/nest_starts",
+      "name": "nest_starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/nest_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/nest_tunnels",
+      "name": "nest_tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/nest_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/roses_common_rooms",
+      "name": "roses_common_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/roses_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/roses_rooms",
+      "name": "roses_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/roses_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/roses_starts",
+      "name": "roses_starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/roses_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/roses_tunnels",
+      "name": "roses_tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/roses_tunnels.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/casino_common_rooms",
+      "name": "casino_common_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/casino_common_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/rooms/casino_rooms",
+      "name": "casino_rooms",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/rooms/casino_rooms.json"
+    },
+    {
+      "id": "the_vault:vault/starts/casino_starts",
+      "name": "casino_starts",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/starts/casino_starts.json"
+    },
+    {
+      "id": "the_vault:vault/tunnels/casino_tunnels",
+      "name": "casino_tunnels",
+      "1.0": "config/the_vault/gen/1.0/template_pools/vault/tunnels/casino_tunnels.json"
     }
   ]
 }

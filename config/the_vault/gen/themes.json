@@ -585,6 +585,66 @@
       "name": "The Sea",
       "color": 3054534,
       "1.0": "config/the_vault/gen/1.0/themes/sea/sea_vault.json"
+    },
+    {
+      "id": "the_vault:classic_vault_idona_titans_heart",
+      "name": "The Titan's Heart",
+      "color": 15221292,
+      "1.0": "config/the_vault/gen/1.0/themes/classic_vault_idona_titans_heart.json"
+    },
+    {
+      "id": "the_vault:classic_vault_abyssal_trench",
+      "name": "Abyss",
+      "color": 932426,
+      "1.0": "config/the_vault/gen/1.0/themes/classic_vault_abyssal_trench.json"
+    },
+    {
+      "id": "the_vault:classic_vault_mire",
+      "name": "Swamp",
+      "color": 5200430,
+      "1.0": "config/the_vault/gen/1.0/themes/classic_vault_mire.json"
+    },
+    {
+      "id": "the_vault:classic_vault_ossuary",
+      "name": "Catacombs",
+      "color": 13220239,
+      "1.0": "config/the_vault/gen/1.0/themes/classic_vault_ossuary.json"
+    },
+    {
+      "id": "the_vault:classic_vault_lantern_court",
+      "name": "Blossom",
+      "color": 12729147,
+      "1.0": "config/the_vault/gen/1.0/themes/classic_vault_lantern_court.json"
+    },
+    {
+      "id": "the_vault:classic_vault_redwood",
+      "name": "Redwood",
+      "color": 9058850,
+      "1.0": "config/the_vault/gen/1.0/themes/classic_vault_redwood.json"
+    },
+    {
+      "id": "the_vault:classic_vault_neon",
+      "name": "Neon",
+      "color": 13639872,
+      "1.0": "config/the_vault/gen/1.0/themes/classic_vault_neon.json"
+    },
+    {
+      "id": "the_vault:classic_vault_nest",
+      "name": "Nest",
+      "color": 15262944,
+      "1.0": "config/the_vault/gen/1.0/themes/classic_vault_nest.json"
+    },
+    {
+      "id": "the_vault:classic_vault_roses",
+      "name": "Roses",
+      "color": 10490922,
+      "1.0": "config/the_vault/gen/1.0/themes/classic_vault_roses.json"
+    },
+    {
+      "id": "the_vault:classic_vault_casino",
+      "name": "Casino",
+      "color": 1997370,
+      "1.0": "config/the_vault/gen/1.0/themes/classic_vault_casino.json"
     }
   ]
 }

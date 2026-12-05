@@ -1,0 +1,31 @@
+{
+  "type": "classic_vault",
+  "starts": "the_vault:vault/starts/casino_starts",
+  "rooms": "the_vault:vault/rooms/casino_rooms",
+  "tunnels": "the_vault:vault/tunnels/casino_tunnels",
+  "ambient_light": 0.25,
+  "fog_color": 2756116,
+  "grass_color": 3828282,
+  "foliage_color": 3828282,
+  "water_color": 2771514,
+  "water_fog_color": 1318424,
+  "particle": "minecraft:end_rod",
+  "particle_probability": 0.0006,
+  "ambient_sounds": [
+    {
+      "sound": "the_vault:coin_pile_place",
+      "min_rate": 120,
+      "max_rate": 400
+    },
+    {
+      "sound": "the_vault:raffle",
+      "min_rate": 1200,
+      "max_rate": 2400
+    },
+    {
+      "sound": "the_vault:coin_pouch_shake",
+      "min_rate": 300,
+      "max_rate": 800
+    }
+  ]
+}

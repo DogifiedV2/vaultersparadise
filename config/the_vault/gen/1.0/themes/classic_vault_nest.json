@@ -1,0 +1,31 @@
+{
+  "type": "classic_vault",
+  "starts": "the_vault:vault/starts/nest_starts",
+  "rooms": "the_vault:vault/rooms/nest_rooms",
+  "tunnels": "the_vault:vault/tunnels/nest_tunnels",
+  "ambient_light": 0.18,
+  "fog_color": 1841186,
+  "grass_color": 4868682,
+  "foliage_color": 4868682,
+  "water_color": 2763316,
+  "water_fog_color": 1315866,
+  "particle": "minecraft:white_ash",
+  "particle_probability": 0.004,
+  "ambient_sounds": [
+    {
+      "sound": "minecraft:entity.spider.ambient",
+      "min_rate": 200,
+      "max_rate": 600
+    },
+    {
+      "sound": "minecraft:entity.spider.step",
+      "min_rate": 300,
+      "max_rate": 800
+    },
+    {
+      "sound": "minecraft:ambient.cave",
+      "min_rate": 900,
+      "max_rate": 1600
+    }
+  ]
+}

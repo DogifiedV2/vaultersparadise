@@ -1,0 +1,15 @@
+{
+  "tile_processors": [
+    {
+      "type": "halloween_effigy_spot",
+      "target": "minecraft:diamond_block"
+    },
+    {
+      "type": "weighted_target",
+      "target": "minecraft:diamond_block",
+      "output": {
+        "minecraft:air": 1
+      }
+    }
+  ]
+}

@@ -133,65 +133,53 @@
       "minecraft:zombie",
       "the_vault:deep_dark_zombie",
       "the_vault:deep_dark_skeleton",
-
       "minecraft:drowned",
       "the_vault:t1_drowned",
       "the_vault:t2_drowned",
-
       "minecraft:husk",
       "the_vault:t1_husk",
       "the_vault:t2_husk",
-
       "minecraft:piglin",
       "the_vault:t1_piglin",
       "the_vault:t2_piglin",
-
       "the_vault:blood_horde_t1",
       "the_vault:blood_horde_t2",
       "the_vault:blood_horde_t3",
       "the_vault:blood_horde_t4",
       "the_vault:blood_horde_t5",
-
       "the_vault:miner_zombie_t0",
       "the_vault:miner_zombie_t1",
       "the_vault:miner_zombie_t2",
       "the_vault:miner_zombie_t3",
       "the_vault:miner_zombie_t4",
       "the_vault:miner_zombie_t5",
-
       "the_vault:mushroom_t0",
       "the_vault:mushroom_t1",
       "the_vault:mushroom_t2",
       "the_vault:mushroom_t3",
       "the_vault:mushroom_t4",
       "the_vault:mushroom_t5",
-
       "the_vault:overgrown_zombie_t0",
       "the_vault:overgrown_zombie_t1",
       "the_vault:overgrown_zombie_t2",
       "the_vault:overgrown_zombie_t3",
       "the_vault:overgrown_zombie_t4",
       "the_vault:overgrown_zombie_t5",
-
       "the_vault:t1_plastic_horde",
       "the_vault:t2_plastic_horde",
       "the_vault:t3_plastic_horde",
       "the_vault:t4_plastic_horde",
       "the_vault:t5_plastic_horde",
-
       "the_vault:winterwalker_t0",
       "the_vault:winterwalker_t1",
       "the_vault:winterwalker_t2",
       "the_vault:winterwalker_t3",
       "the_vault:winterwalker_t4",
       "the_vault:winterwalker_t5",
-
       "the_vault:jack",
       "the_vault:jack_poison",
       "the_vault:grinch",
-
       "the_vault:vault_yellow_gummy_soldier",
-
       "rottencreatures:undead_miner",
       "the_vault:mummy_t0",
       "the_vault:mummy_t1",
@@ -208,97 +196,79 @@
       "the_vault:gilt_grunt",
       "the_vault:barnacle_grunt",
       "the_vault:ringer",
-      "the_vault:ticker"
+      "the_vault:ticker",
+      "the_vault:tenos_spark",
+      "the_vault:idona_bloodling"
     ],
     "the_vault:assassin": [
       "minecraft:shulker",
       "minecraft:polar_bear",
       "minecraft:blaze",
-
       "minecraft:skeleton",
       "the_vault:t1_skeleton",
       "the_vault:t2_skeleton",
       "the_vault:t3_skeleton",
-
       "minecraft:stray",
       "the_vault:t1_stray",
       "the_vault:t2_stray",
       "the_vault:t3_stray",
-
       "minecraft:wither_skeleton",
       "the_vault:t1_wither_skeleton",
       "the_vault:t2_wither_skeleton",
       "the_vault:t3_wither_skeleton",
-
       "the_vault:vault_spider",
-
       "minecraft:creeper",
       "the_vault:t1_creeper",
       "the_vault:t2_creeper",
       "the_vault:t3_creeper",
-
       "minecraft:enderman",
       "the_vault:t1_enderman",
       "the_vault:t2_enderman",
       "the_vault:t3_enderman",
-
       "minecraft:slime",
       "minecraft:magma_cube",
       "the_vault:blood_slime",
       "the_vault:plastic_creeper",
-
       "the_vault:skeleton_pirate_t0",
       "the_vault:skeleton_pirate_t1",
       "the_vault:skeleton_pirate_t2",
       "the_vault:skeleton_pirate_t3",
       "the_vault:skeleton_pirate_t4",
       "the_vault:skeleton_pirate_t5",
-
       "the_vault:blood_skeleton_t0",
       "the_vault:blood_skeleton_t1",
       "the_vault:blood_skeleton_t2",
       "the_vault:blood_skeleton_t3",
       "the_vault:blood_skeleton_t4",
       "the_vault:blood_skeleton_t5",
-
       "the_vault:t1_plastic_skeleton",
       "the_vault:t2_plastic_skeleton",
       "the_vault:t3_plastic_skeleton",
-
       "the_vault:t0_cave_skeleton",
       "the_vault:t1_cave_skeleton",
       "the_vault:t2_cave_skeleton",
       "the_vault:t3_cave_skeleton",
       "the_vault:t4_cave_skeleton",
       "the_vault:t5_cave_skeleton",
-
       "the_vault:deep_dark_silverfish",
       "the_vault:deep_dark_piglin",
-
       "the_vault:vault_blue_gummy_soldier",
       "the_vault:vault_green_gummy_soldier",
-
       "the_vault:overgrown_woodman_t0",
       "the_vault:overgrown_woodman_t1",
       "the_vault:overgrown_woodman_t2",
-
       "the_vault:t3_piglin",
-
       "the_vault:crab",
       "the_vault:vault_wraith_white",
       "the_vault:vault_wraith_yellow",
       "the_vault:swamp_zombie",
-
       "the_vault:levishroom",
       "the_vault:winter_wolf",
       "the_vault:aggressive_goat",
-
       "the_vault:jack_o_web",
       "the_vault:grimwick",
-
       "auxiliaryblocks:gingerbread_man",
       "auxiliaryblocks:gingerbread_man_small",
-
       "auxiliaryblocks:snowdood",
       "rottencreatures:mummy",
       "the_vault:rime_mantis",
@@ -308,7 +278,9 @@
       "the_vault:drip_lurker",
       "the_vault:snapjaw_bloom",
       "the_vault:sand_wraith",
-      "the_vault:hourshot"
+      "the_vault:hourshot",
+      "the_vault:tenos_sentinel",
+      "the_vault:idona_spitter"
     ],
     "the_vault:tank": [
       "the_vault:t3_zombie",
@@ -326,7 +298,6 @@
       "the_vault:plastic_villager_tank",
       "the_vault:craftenstein",
       "the_vault:yeti",
-
       "rottencreatures:dead_beard",
       "rottencreatures:glacial_hunter",
       "the_vault:cannon_hermit",
@@ -336,7 +307,9 @@
       "the_vault:ore_hauler",
       "the_vault:rimeback_ram",
       "the_vault:longcase",
-      "the_vault:bell_ox"
+      "the_vault:bell_ox",
+      "the_vault:tenos_conduit",
+      "the_vault:idona_reaver"
     ],
     "the_vault:winterwalker": [
       "the_vault:winterwalker_t0",
@@ -432,8 +405,9 @@
       "the_vault:the_vessel",
       "the_vault:bramble_beast",
       "the_vault:time_guard",
-      "the_vault:archivist",
-      "the_vault:pumpking"
+      "the_vault:cosmic_matrix",
+      "the_vault:pumpking",
+      "the_vault:obsidian_brute"
     ],
     "the_vault:great_pyre": [
       "the_vault:ash_moth",
@@ -453,10 +427,8 @@
     "the_vault:vessel": [
       "the_vault:the_vessel"
     ],
-
     "the_vault:hitman": [
       "hitmanhunt:hitman"
     ]
   }
 }
-

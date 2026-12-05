@@ -411,6 +411,11 @@
       "1.0": "config/the_vault/gen/1.0/palettes/generic/spawners/wendarr_mobs.json"
     },
     {
+      "id": "the_vault:generic/spawners/tenos_mobs",
+      "name": "Tenos Mobs",
+      "1.0": "config/the_vault/gen/1.0/palettes/generic/spawners/tenos_mobs.json"
+    },
+    {
       "id": "the_vault:generic/spawners/lush_cave_mobs",
       "name": "Lush Cave Mobs",
       "1.0": "config/the_vault/gen/1.0/palettes/generic/spawners/lush_cave_mobs.json"
@@ -2779,6 +2784,61 @@
       "id": "the_vault:generic/spawners/arcane_mobs",
       "name": "Arcane Mobs",
       "1.0": "config/the_vault/gen/1.0/palettes/generic/spawners/arcane_mobs.json"
+    },
+    {
+      "id": "the_vault:generic/spawners/idona_mobs",
+      "name": "Idona Mobs",
+      "1.0": "config/the_vault/gen/1.0/palettes/generic/spawners/idona_mobs.json"
+    },
+    {
+      "id": "the_vault:generic/idona_elite_spawners",
+      "name": "Idona Elite Spawners",
+      "1.0": "config/the_vault/gen/1.0/palettes/generic/idona_elite_spawners.json"
+    },
+    {
+      "id": "the_vault:universal_abyssal_trench",
+      "name": "Universal Abyssal Trench",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_abyssal_trench.json"
+    },
+    {
+      "id": "the_vault:universal_mire",
+      "name": "Universal Mire",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_mire.json"
+    },
+    {
+      "id": "the_vault:universal_ossuary",
+      "name": "Universal Ossuary",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_ossuary.json"
+    },
+    {
+      "id": "the_vault:universal_lantern_court",
+      "name": "Universal Lantern Court",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_lantern_court.json"
+    },
+    {
+      "id": "the_vault:universal_redwood",
+      "name": "Universal Redwood",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_redwood.json"
+    },
+    {
+      "id": "the_vault:universal_neon",
+      "name": "Universal Neon",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_neon.json"
+    },
+    {
+      "id": "the_vault:universal_nest",
+      "name": "Universal Nest",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_nest.json"
+    },
+    {
+      "id": "the_vault:universal_roses",
+      "name": "Universal Roses",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_roses.json"
+    },
+    {
+      "id": "the_vault:universal_casino",
+      "name": "Universal Casino",
+      "1.0": "config/the_vault/gen/1.0/palettes/universal_casino.json"
     }
   ]
 }

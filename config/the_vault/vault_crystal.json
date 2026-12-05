@@ -121,6 +121,34 @@
           {
             "value": "the_vault:classic_vault_meltdown",
             "weight": 7
+          },
+          {
+            "value": "the_vault:classic_vault_abyssal_trench",
+            "weight": 8
+          },
+          {
+            "value": "the_vault:classic_vault_mire",
+            "weight": 16
+          },
+          {
+            "value": "the_vault:classic_vault_ossuary",
+            "weight": 12
+          },
+          {
+            "value": "the_vault:classic_vault_lantern_court",
+            "weight": 16
+          },
+          {
+            "value": "the_vault:classic_vault_redwood",
+            "weight": 16
+          },
+          {
+            "value": "the_vault:classic_vault_neon",
+            "weight": 7
+          },
+          {
+            "value": "the_vault:classic_vault_nest",
+            "weight": 12
           }
         ],
         "seasonalWeights": {
@@ -264,6 +292,34 @@
           {
             "value": "the_vault:classic_vault_plastic",
             "weight": 5
+          },
+          {
+            "value": "the_vault:classic_vault_abyssal_trench",
+            "weight": 8
+          },
+          {
+            "value": "the_vault:classic_vault_mire",
+            "weight": 16
+          },
+          {
+            "value": "the_vault:classic_vault_ossuary",
+            "weight": 12
+          },
+          {
+            "value": "the_vault:classic_vault_lantern_court",
+            "weight": 16
+          },
+          {
+            "value": "the_vault:classic_vault_redwood",
+            "weight": 16
+          },
+          {
+            "value": "the_vault:classic_vault_nest",
+            "weight": 12
+          },
+          {
+            "value": "the_vault:classic_vault_neon",
+            "weight": 7
           }
         ],
         "seasonalWeights": {
@@ -459,6 +515,38 @@
           {
             "value": "the_vault:classic_vault_starless_keep",
             "weight": 5
+          },
+          {
+            "value": "the_vault:classic_vault_abyssal_trench",
+            "weight": 19
+          },
+          {
+            "value": "the_vault:classic_vault_mire",
+            "weight": 38
+          },
+          {
+            "value": "the_vault:classic_vault_ossuary",
+            "weight": 29
+          },
+          {
+            "value": "the_vault:classic_vault_lantern_court",
+            "weight": 38
+          },
+          {
+            "value": "the_vault:classic_vault_roses",
+            "weight": 10
+          },
+          {
+            "value": "the_vault:classic_vault_redwood",
+            "weight": 38
+          },
+          {
+            "value": "the_vault:classic_vault_neon",
+            "weight": 5
+          },
+          {
+            "value": "the_vault:classic_vault_nest",
+            "weight": 29
           }
         ],
         "seasonalWeights": {
@@ -666,6 +754,38 @@
           {
             "value": "the_vault:classic_vault_starless_keep",
             "weight": 10
+          },
+          {
+            "value": "the_vault:classic_vault_abyssal_trench",
+            "weight": 19
+          },
+          {
+            "value": "the_vault:classic_vault_mire",
+            "weight": 38
+          },
+          {
+            "value": "the_vault:classic_vault_ossuary",
+            "weight": 29
+          },
+          {
+            "value": "the_vault:classic_vault_lantern_court",
+            "weight": 38
+          },
+          {
+            "value": "the_vault:classic_vault_roses",
+            "weight": 20
+          },
+          {
+            "value": "the_vault:classic_vault_redwood",
+            "weight": 38
+          },
+          {
+            "value": "the_vault:classic_vault_neon",
+            "weight": 7
+          },
+          {
+            "value": "the_vault:classic_vault_nest",
+            "weight": 29
           }
         ],
         "seasonalWeights": {
@@ -2457,6 +2577,44 @@
         }
       }
     ],
+    "the_vault:crystal_seal_live_wire_trial": [
+      {
+        "level": 0,
+        "exhausted": true,
+        "wipe": true,
+        "input": [
+          "the_vault:vault_crystal"
+        ],
+        "objective": {
+          "type": "live_wire_trial"
+        },
+        "modifiers": {
+          "type": "default",
+          "list": [],
+          "random_modifiers": true,
+          "clarity": false
+        }
+      }
+    ],
+    "the_vault:crystal_seal_live_wire": [
+      {
+        "level": 0,
+        "exhausted": true,
+        "wipe": true,
+        "input": [
+          "the_vault:vault_crystal"
+        ],
+        "objective": {
+          "type": "live_wire"
+        },
+        "modifiers": {
+          "type": "default",
+          "list": [],
+          "random_modifiers": true,
+          "clarity": false
+        }
+      }
+    ],
     "the_vault:crystal_seal_escort": [
       {
         "level": 0,
@@ -2510,6 +2668,44 @@
           "type": "default",
           "list": [],
           "random_modifiers": false,
+          "clarity": false
+        }
+      }
+    ],
+    "the_vault:crystal_seal_crucible": [
+      {
+        "level": 0,
+        "exhausted": true,
+        "wipe": true,
+        "input": [
+          "the_vault:vault_crystal"
+        ],
+        "objective": {
+          "type": "crucible"
+        },
+        "modifiers": {
+          "type": "default",
+          "list": [],
+          "random_modifiers": true,
+          "clarity": false
+        }
+      }
+    ],
+    "the_vault:crystal_seal_blood": [
+      {
+        "level": 0,
+        "exhausted": true,
+        "wipe": true,
+        "input": [
+          "the_vault:vault_crystal"
+        ],
+        "objective": {
+          "type": "bloodbath"
+        },
+        "modifiers": {
+          "type": "default",
+          "list": [],
+          "random_modifiers": true,
           "clarity": false
         }
       }

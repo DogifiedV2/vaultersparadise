@@ -1,6 +1,16 @@
 {
   "modifiers": {
     "the_vault:modifier_type/empty": {
+      "the_vault:stocking_stuffer": {
+        "properties": {},
+        "display": {
+          "name": "Stocking Stuffer",
+          "color": "#E2453C",
+          "description": "Twice as many Ornaments in this vault",
+          "descriptionFormatted": "Twice as many Ornaments in this vault",
+          "icon": "the_vault:gui/modifiers/stocking_stuffer"
+        }
+      },
       "the_vault:warrior": {
         "properties": {},
         "display": {
@@ -383,6 +393,18 @@
       }
     },
     "the_vault:modifier_type/drop_on_kill": {
+      "the_vault:christmas_crackers": {
+        "properties": {
+          "filter": "",
+          "lootTable": "the_vault:christmas_crackers"
+        },
+        "display": {
+          "name": "Christmas Crackers",
+          "color": "#F0C24A",
+          "description": "Kills sometimes pop open with coins or a gem",
+          "icon": "the_vault:gui/modifiers/christmas_crackers"
+        }
+      },
       "the_vault:bronze_nuke": {
         "properties": {
           "filter": "",
@@ -827,6 +849,21 @@
       }
     },
     "the_vault:modifier_type/player_effect": {
+      "the_vault:yuletide_cheer": {
+        "properties": {
+          "effect": "minecraft:regeneration",
+          "effectAmplifier": 1,
+          "operator": "add",
+          "type": "icon_only"
+        },
+        "display": {
+          "name": "Yuletide Cheer",
+          "color": "#3FA34D",
+          "description": "+1 Regeneration",
+          "descriptionFormatted": "+%d Regeneration",
+          "icon": "the_vault:gui/modifiers/yuletide_cheer"
+        }
+      },
       "the_vault:hunger": {
         "properties": {
           "effect": "minecraft:hunger",
@@ -1566,6 +1603,20 @@
       }
     },
     "the_vault:modifier_type/grouped": {
+      "the_vault:naughty_list": {
+        "properties": {
+          "children": {
+            "the_vault:naughty_list_loot": 1,
+            "the_vault:mob_damage_25": 1
+          }
+        },
+        "display": {
+          "name": "Naughty List",
+          "color": "#6E6E78",
+          "description": "+25% Item Quantity, but +25% Mob Damage",
+          "icon": "the_vault:gui/modifiers/naughty_list"
+        }
+      },
       "the_vault:royale": {
         "properties": {
           "children": {
@@ -2492,6 +2543,18 @@
       }
     },
     "the_vault:modifier_type/loot_item_quantity": {
+      "the_vault:naughty_list_loot": {
+        "properties": {
+          "percentage": 0.25
+        },
+        "display": {
+          "name": "Naughty List",
+          "color": "#6E6E78",
+          "description": "+25% Item Quantity",
+          "descriptionFormatted": "+%d%% Item Quantity",
+          "icon": "the_vault:gui/modifiers/naughty_list"
+        }
+      },
       "the_vault:item_quantity_1": {
         "properties": {
           "percentage": 0.01
@@ -4665,6 +4728,20 @@
       }
     },
     "the_vault:modifier_type/mob_attribute": {
+      "the_vault:snowbound": {
+        "properties": {
+          "type": "speed_additive_percentile",
+          "amount": -0.15,
+          "attributeStackingStrategy": "STACK"
+        },
+        "display": {
+          "name": "Snowbound",
+          "color": "#9CCBF0",
+          "description": "-15% Mob Speed",
+          "descriptionFormatted": "-%d%% Mob Speed",
+          "icon": "the_vault:gui/modifiers/snowbound"
+        }
+      },
       "the_vault:mob_health_25": {
         "properties": {
           "type": "max_health_additive_percentile",
