@@ -2551,6 +2551,44 @@
           "clarity": false
         }
       }
+    ],
+    "the_vault:crystal_seal_crucible": [
+      {
+        "level": 0,
+        "exhausted": true,
+        "wipe": true,
+        "input": [
+          "the_vault:vault_crystal"
+        ],
+        "objective": {
+          "type": "crucible"
+        },
+        "modifiers": {
+          "type": "default",
+          "list": [],
+          "random_modifiers": true,
+          "clarity": false
+        }
+      }
+    ],
+    "the_vault:crystal_seal_blood": [
+      {
+        "level": 0,
+        "exhausted": true,
+        "wipe": true,
+        "input": [
+          "the_vault:vault_crystal"
+        ],
+        "objective": {
+          "type": "bloodbath"
+        },
+        "modifiers": {
+          "type": "default",
+          "list": [],
+          "random_modifiers": true,
+          "clarity": false
+        }
+      }
     ]
   },
   "PROPERTIES": {

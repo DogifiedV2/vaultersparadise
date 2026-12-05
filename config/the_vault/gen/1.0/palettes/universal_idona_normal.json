@@ -649,11 +649,11 @@
         },
         {
             "type": "reference",
-            "id": "the_vault:generic/spawners/nether_mobs"
+            "id": "the_vault:generic/spawners/idona_mobs"
         },
         {
             "type": "reference",
-            "id": "the_vault:generic/nether_elite_spawners"
+            "id": "the_vault:generic/idona_elite_spawners"
         }
     ],
     "entity_processors": [],

@@ -2784,6 +2784,16 @@
       "id": "the_vault:generic/spawners/arcane_mobs",
       "name": "Arcane Mobs",
       "1.0": "config/the_vault/gen/1.0/palettes/generic/spawners/arcane_mobs.json"
+    },
+    {
+      "id": "the_vault:generic/spawners/idona_mobs",
+      "name": "Idona Mobs",
+      "1.0": "config/the_vault/gen/1.0/palettes/generic/spawners/idona_mobs.json"
+    },
+    {
+      "id": "the_vault:generic/idona_elite_spawners",
+      "name": "Idona Elite Spawners",
+      "1.0": "config/the_vault/gen/1.0/palettes/generic/idona_elite_spawners.json"
     }
   ]
 }

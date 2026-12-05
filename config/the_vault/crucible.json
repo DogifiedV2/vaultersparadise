@@ -1,0 +1,50 @@
+{
+  "crucible_price_blood": 3000,
+  "price_per_extra_player": 0.5,
+  "champion": "obsidian_brute",
+  "enemy_scale_band": "obsidian_brute",
+  "finale_ticks": 200,
+  "theme": "the_vault:classic_vault_idona_normal",
+  "crate_type": "SCAVENGER",
+  "crate_loot": "scavenger",
+  "blood": {
+    "champion_mob": 12,
+    "mobs": [
+      {
+        "target": "@the_vault:elite",
+        "blood": 20
+      },
+      {
+        "target": "@the_vault:tank",
+        "blood": 6
+      },
+      {
+        "target": "@the_vault:assassin",
+        "blood": 4
+      },
+      {
+        "target": "@the_vault:horde",
+        "blood": 2
+      },
+      {
+        "target": "@the_vault:fighter",
+        "blood": 2
+      }
+    ]
+  },
+  "streak": {
+    "window_seconds": 6.0,
+    "bonus_per_kill": 0.05,
+    "max_multiplier": 3.0
+  },
+  "bloodbath": {
+    "first_strike_seconds": 600,
+    "strike_seconds": 300,
+    "enemy_strength_per_strike": 0.33,
+    "dust_per_strike": 0.33,
+    "base_dust_blood": 9500,
+    "dust_party_share_per_extra_player": 1.0,
+    "crate_quantity_per_strike": 0.06,
+    "crate_strike_credit_blood": 80
+  }
+}
