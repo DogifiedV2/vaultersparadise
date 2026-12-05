@@ -2457,6 +2457,44 @@
         }
       }
     ],
+    "the_vault:crystal_seal_live_wire_trial": [
+      {
+        "level": 0,
+        "exhausted": true,
+        "wipe": true,
+        "input": [
+          "the_vault:vault_crystal"
+        ],
+        "objective": {
+          "type": "live_wire_trial"
+        },
+        "modifiers": {
+          "type": "default",
+          "list": [],
+          "random_modifiers": true,
+          "clarity": false
+        }
+      }
+    ],
+    "the_vault:crystal_seal_live_wire": [
+      {
+        "level": 0,
+        "exhausted": true,
+        "wipe": true,
+        "input": [
+          "the_vault:vault_crystal"
+        ],
+        "objective": {
+          "type": "live_wire"
+        },
+        "modifiers": {
+          "type": "default",
+          "list": [],
+          "random_modifiers": true,
+          "clarity": false
+        }
+      }
+    ],
     "the_vault:crystal_seal_escort": [
       {
         "level": 0,

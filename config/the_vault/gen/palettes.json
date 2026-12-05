@@ -411,6 +411,11 @@
       "1.0": "config/the_vault/gen/1.0/palettes/generic/spawners/wendarr_mobs.json"
     },
     {
+      "id": "the_vault:generic/spawners/tenos_mobs",
+      "name": "Tenos Mobs",
+      "1.0": "config/the_vault/gen/1.0/palettes/generic/spawners/tenos_mobs.json"
+    },
+    {
       "id": "the_vault:generic/spawners/lush_cave_mobs",
       "name": "Lush Cave Mobs",
       "1.0": "config/the_vault/gen/1.0/palettes/generic/spawners/lush_cave_mobs.json"

@@ -1,0 +1,91 @@
+{
+  "theme": "the_vault:classic_vault_tenos_normal",
+  "crate_type": "SCAVENGER",
+  "crate_loot": "scavenger",
+  "charge": {
+    "champion_mob": 72,
+    "mobs": [
+      {
+        "target": "@the_vault:elite",
+        "charge": 120
+      },
+      {
+        "target": "@the_vault:tank",
+        "charge": 36
+      },
+      {
+        "target": "@the_vault:assassin",
+        "charge": 24
+      },
+      {
+        "target": "@the_vault:horde",
+        "charge": 12
+      },
+      {
+        "target": "@the_vault:fighter",
+        "charge": 12
+      }
+    ],
+    "chests": [
+      {
+        "target": "the_vault:wooden_chest",
+        "charge": 30
+      },
+      {
+        "target": "@the_vault:gilded",
+        "charge": 50
+      },
+      {
+        "target": "@the_vault:ornate",
+        "charge": 50
+      },
+      {
+        "target": "@the_vault:living",
+        "charge": 50
+      }
+    ],
+    "coin_pile": 20,
+    "vault_ore": 20
+  },
+  "power": {
+    "half_power_charge": 800,
+    "max_speed_bonus": 0.5,
+    "max_chain_share": 0.6,
+    "chain_targets": 1,
+    "chain_targets_at_full_power": 5,
+    "chain_range": 6.0,
+    "chain_min_power": 0.05,
+    "chain_interval_ticks": 4
+  },
+  "spill": {
+    "share": 0.25,
+    "min_carried": 40,
+    "sparks": 5,
+    "spark_lifetime_seconds": 8,
+    "spark_pickup_delay_ticks": 16,
+    "scatter_blocks": 3.0
+  },
+  "rods": {
+    "room_chance": 0.5,
+    "fallback_rooms_per_rod": 2,
+    "fallback_grace_seconds": 20
+  },
+  "trial": {
+    "rods_needed": 5,
+    "rod_capacity": 1200,
+    "capacity_per_extra_player": 0.5,
+    "champion": "cosmic_matrix",
+    "enemy_scale_band": "cosmic_matrix",
+    "finale_ticks": 140
+  },
+  "endless": {
+    "first_surge_seconds": 600,
+    "surge_seconds": 300,
+    "enemy_strength_per_surge": 0.33,
+    "dust_per_surge": 0.33,
+    "base_dust_charge": 30000,
+    "dust_party_share_per_extra_player": 1.0,
+    "crate_quantity_per_surge": 0.06,
+    "crate_surge_credit_charge": 200
+  }
+}
