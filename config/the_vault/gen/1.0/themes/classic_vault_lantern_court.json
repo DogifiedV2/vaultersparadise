@@ -1,0 +1,31 @@
+{
+  "type": "classic_vault",
+  "starts": "the_vault:vault/starts/lantern_court_starts",
+  "rooms": "the_vault:vault/rooms/lantern_court_rooms",
+  "tunnels": "the_vault:vault/tunnels/lantern_court_tunnels",
+  "ambient_light": 0.2,
+  "fog_color": 1972280,
+  "grass_color": 4090442,
+  "foliage_color": 4876864,
+  "water_color": 1981018,
+  "water_fog_color": 1318454,
+  "particle": "minecraft:falling_dust minecraft:pink_wool",
+  "particle_probability": 0.003,
+  "ambient_sounds": [
+    {
+      "sound": "minecraft:block.bell.resonate",
+      "min_rate": 1800,
+      "max_rate": 3600
+    },
+    {
+      "sound": "minecraft:block.note_block.chime",
+      "min_rate": 500,
+      "max_rate": 1200
+    },
+    {
+      "sound": "minecraft:block.campfire.crackle",
+      "min_rate": 300,
+      "max_rate": 800
+    }
+  ]
+}

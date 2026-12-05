@@ -121,6 +121,34 @@
           {
             "value": "the_vault:classic_vault_meltdown",
             "weight": 7
+          },
+          {
+            "value": "the_vault:classic_vault_abyssal_trench",
+            "weight": 8
+          },
+          {
+            "value": "the_vault:classic_vault_mire",
+            "weight": 16
+          },
+          {
+            "value": "the_vault:classic_vault_ossuary",
+            "weight": 12
+          },
+          {
+            "value": "the_vault:classic_vault_lantern_court",
+            "weight": 16
+          },
+          {
+            "value": "the_vault:classic_vault_redwood",
+            "weight": 16
+          },
+          {
+            "value": "the_vault:classic_vault_neon",
+            "weight": 7
+          },
+          {
+            "value": "the_vault:classic_vault_nest",
+            "weight": 12
           }
         ],
         "seasonalWeights": {
@@ -264,6 +292,34 @@
           {
             "value": "the_vault:classic_vault_plastic",
             "weight": 5
+          },
+          {
+            "value": "the_vault:classic_vault_abyssal_trench",
+            "weight": 8
+          },
+          {
+            "value": "the_vault:classic_vault_mire",
+            "weight": 16
+          },
+          {
+            "value": "the_vault:classic_vault_ossuary",
+            "weight": 12
+          },
+          {
+            "value": "the_vault:classic_vault_lantern_court",
+            "weight": 16
+          },
+          {
+            "value": "the_vault:classic_vault_redwood",
+            "weight": 16
+          },
+          {
+            "value": "the_vault:classic_vault_nest",
+            "weight": 12
+          },
+          {
+            "value": "the_vault:classic_vault_neon",
+            "weight": 7
           }
         ],
         "seasonalWeights": {
@@ -459,6 +515,42 @@
           {
             "value": "the_vault:classic_vault_starless_keep",
             "weight": 5
+          },
+          {
+            "value": "the_vault:classic_vault_abyssal_trench",
+            "weight": 19
+          },
+          {
+            "value": "the_vault:classic_vault_mire",
+            "weight": 38
+          },
+          {
+            "value": "the_vault:classic_vault_ossuary",
+            "weight": 29
+          },
+          {
+            "value": "the_vault:classic_vault_lantern_court",
+            "weight": 38
+          },
+          {
+            "value": "the_vault:classic_vault_roses",
+            "weight": 10
+          },
+          {
+            "value": "the_vault:classic_vault_redwood",
+            "weight": 38
+          },
+          {
+            "value": "the_vault:classic_vault_casino",
+            "weight": 5
+          },
+          {
+            "value": "the_vault:classic_vault_neon",
+            "weight": 5
+          },
+          {
+            "value": "the_vault:classic_vault_nest",
+            "weight": 29
           }
         ],
         "seasonalWeights": {
@@ -666,6 +758,42 @@
           {
             "value": "the_vault:classic_vault_starless_keep",
             "weight": 10
+          },
+          {
+            "value": "the_vault:classic_vault_abyssal_trench",
+            "weight": 19
+          },
+          {
+            "value": "the_vault:classic_vault_mire",
+            "weight": 38
+          },
+          {
+            "value": "the_vault:classic_vault_ossuary",
+            "weight": 29
+          },
+          {
+            "value": "the_vault:classic_vault_lantern_court",
+            "weight": 38
+          },
+          {
+            "value": "the_vault:classic_vault_roses",
+            "weight": 20
+          },
+          {
+            "value": "the_vault:classic_vault_redwood",
+            "weight": 38
+          },
+          {
+            "value": "the_vault:classic_vault_casino",
+            "weight": 10
+          },
+          {
+            "value": "the_vault:classic_vault_neon",
+            "weight": 7
+          },
+          {
+            "value": "the_vault:classic_vault_nest",
+            "weight": 29
           }
         ],
         "seasonalWeights": {

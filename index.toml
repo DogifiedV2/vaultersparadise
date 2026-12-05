@@ -3774,7 +3774,7 @@ hash = "52d1985d0f89edfd8c71b4c616bcf37b7ce127f1253e9d0cc1ef41739d97b305"
 
 [[files]]
 file = "config/the_vault/augment.json"
-hash = "46603dac65087e1b9521a4bf21137769c082b8f5910c5cc459caacc0a0b9cadb"
+hash = "858dcd1d2eb05416c7a63fee1b3cbc02cec2fc7d1189ab76714e1b0d818f6741"
 
 [[files]]
 file = "config/the_vault/augment_box.json"
@@ -7329,6 +7329,10 @@ file = "config/the_vault/gen/1.0/palettes/trove/base.json"
 hash = "f3dda50b9d30f4c4f4550e14aacf2efefc2c3fca34549d14a334e3876aa09470"
 
 [[files]]
+file = "config/the_vault/gen/1.0/palettes/universal_abyssal_trench.json"
+hash = "778a76f92ff996455cdef5b224d11eb0665e51b5fc25bbd35702b4e85c1445be"
+
+[[files]]
 file = "config/the_vault/gen/1.0/palettes/universal_alpha.json"
 hash = "9df04648faa50d1ee58095f78ae72c296cf4cac0f422193449d9481314936c48"
 
@@ -7359,6 +7363,10 @@ hash = "2ce8a6245627e1cf73039f01a4d068acef93113789a06307ac7983b536ca405e"
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/universal_blood_moon.json"
 hash = "97675e4b3b92f1383f29012370afc46e6d31581d395ec5193b6c90236c8526b6"
+
+[[files]]
+file = "config/the_vault/gen/1.0/palettes/universal_casino.json"
+hash = "f7319971dba7a31ebabcad365f9477dc78bfa91ddd3b2619e54c261840baea37"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/universal_cave.json"
@@ -7457,6 +7465,10 @@ file = "config/the_vault/gen/1.0/palettes/universal_intermediary.json"
 hash = "799b05cc7af600cbbb7cad6111739b8c26029899cca49ae869d13905dce24b45"
 
 [[files]]
+file = "config/the_vault/gen/1.0/palettes/universal_lantern_court.json"
+hash = "d4787172f19eb3d3b41c46e5e7eeb5baa5bade292152a2ef5065672c778100ab"
+
+[[files]]
 file = "config/the_vault/gen/1.0/palettes/universal_living_cave.json"
 hash = "40a10855a6b6c39f51c2799632e90d13207034b69aa536656f5bb6a846ac9e50"
 
@@ -7473,8 +7485,20 @@ file = "config/the_vault/gen/1.0/palettes/universal_mesa.json"
 hash = "12925898a843c4c9f4932326cbca028fbe2797d76a14184fdc221f12424098c7"
 
 [[files]]
+file = "config/the_vault/gen/1.0/palettes/universal_mire.json"
+hash = "21868c47f3d32c6bb0bb7b32a66d94094c0fde4c2c8d64c1d87a0ae8859447b9"
+
+[[files]]
 file = "config/the_vault/gen/1.0/palettes/universal_mushroom.json"
 hash = "4d1d651a9f25cc2d45bcfe0baf6a50a7d7711b232c65a0768f354b7f83df4b17"
+
+[[files]]
+file = "config/the_vault/gen/1.0/palettes/universal_neon.json"
+hash = "fabe6c2d9d7403c18e4b5fd79d0bc7f7ee0317ab42dc16852c64c91d0862247a"
+
+[[files]]
+file = "config/the_vault/gen/1.0/palettes/universal_nest.json"
+hash = "03ec68a843f0b97d9293d1e786ed55f80e12c94b9b36ae8c9e50f812a677ec26"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/universal_nether_blackstone.json"
@@ -7491,6 +7515,10 @@ hash = "ff8fed43a4cc91b7eb1bc452f0ea914623bd2b81b47ced0f44e99e02b34b4f57"
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/universal_nether_warped.json"
 hash = "697d885afa8953871a9cab79da51de45ca5a6e66a1cdf473e1d4de9f73a8999c"
+
+[[files]]
+file = "config/the_vault/gen/1.0/palettes/universal_ossuary.json"
+hash = "c496dc231e965994a79adc3bbfb42a7af323d46fdcde86df5e23f3ff19e36262"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/universal_plastic.json"
@@ -7519,6 +7547,14 @@ hash = "c72c57c6a818e65892340bc50e388b1c722c64e6704dfd900a5933a3c1b5c8d1"
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/universal_raw_cave_granite.json"
 hash = "76cf1d9570da1b288bfbab8cbecd3f6968c1c30eb87c274b45113020ff5ef1ba"
+
+[[files]]
+file = "config/the_vault/gen/1.0/palettes/universal_redwood.json"
+hash = "8d1c7c58b33648baf4966260dc3f39ab2749c1d131231c9d94933a12f52a3308"
+
+[[files]]
+file = "config/the_vault/gen/1.0/palettes/universal_roses.json"
+hash = "9ffae239b7b62bf62cf3bfe1bd1822bade794f33ac6adf745645edb552d71807"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/universal_sandy_cave.json"
@@ -14633,6 +14669,14 @@ file = "config/the_vault/gen/1.0/template_pools/vault/portals/portals.json"
 hash = "eff76b2011b8a2512fa64dc053b952550d0dbfd0f882b2edd0a32d4ba325dc27"
 
 [[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/abyssal_trench_common_rooms.json"
+hash = "caebd48152390c7d63ae1e6565abb6ba77f4a6bcdc37b37dcb836de79302f856"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/abyssal_trench_rooms.json"
+hash = "409652fa10f2dd7971fcc5285c3c1b17e406cb641c8c0fa80d1ef7cc7399de06"
+
+[[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/rooms/alpha_common_rooms.json"
 hash = "b91a26cbfb8777b5b56554d0ae0635f141db9241ec08728d7906fb20e52d5c6f"
 
@@ -14695,6 +14739,14 @@ hash = "f10b2370c15528c2b0d77927e17eed08f0107a8f7dbb5cf5fad5ab1750145abd"
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/rooms/blood_rooms.json"
 hash = "6f646f3d17e3b9d00da726a87359e084205e3187c67604ea6828750fc1deab86"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/casino_common_rooms.json"
+hash = "205797c1d3a4b2eb419b557c82138b3c0db2b4146fd177f7e677ba21cf8c23ef"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/casino_rooms.json"
+hash = "1a36c86d878d2e1acb2ca444ee4d38398890ab3e5777096c0fe7b6195d4732f9"
 
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/rooms/cave_andersite_common_rooms.json"
@@ -15669,6 +15721,14 @@ file = "config/the_vault/gen/1.0/template_pools/vault/rooms/idona_rooms.json"
 hash = "9a5cd457fa40b49b0c59d97ecf658cf8e6d9a95bf7e986df6d1d1faa7a4542be"
 
 [[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/lantern_court_common_rooms.json"
+hash = "61d2b13853f10197e1b6028e1c17acd4d1b67d7c83156ae50bd4886cd008dfaa"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/lantern_court_rooms.json"
+hash = "d4397eec637ce882a5abccec08df8301c2fdcca54711dc1edcf767a29ac00be8"
+
+[[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/rooms/living_cave_common_rooms.json"
 hash = "5a8ad04f35715f0fd807b7577b5cbf2a51adf3d0a0493e4ac173419fea11aac8"
 
@@ -15705,12 +15765,36 @@ file = "config/the_vault/gen/1.0/template_pools/vault/rooms/mesa_rooms.json"
 hash = "97eebf94cf870de6ecf083090086e57e6df1653aa9972d046bcc36520a5ccb19"
 
 [[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/mire_common_rooms.json"
+hash = "1d9b5b37fcb8721a36118a583d94e8174210a5076909857d2aaac34f7443390f"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/mire_rooms.json"
+hash = "278689269c2a4dc7be2d274ce08dec1b1e35c8c8f650a149c60516ebdcb04097"
+
+[[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/rooms/mushroom_common_rooms.json"
 hash = "f0929cfc1e2eccec00ccdcf9177d389cacb643ce461be7785659183818a56174"
 
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/rooms/mushroom_rooms.json"
 hash = "dc40461d7f16f77da854161be35d8690373c311744efd97ceeb6130737fb0732"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/neon_common_rooms.json"
+hash = "21e9568d4c73f5757b2c11b2c03946bac5462eec619beb82201487f69fe36178"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/neon_rooms.json"
+hash = "906e23bf8611090fab90969be8a0c85668570f6a85eb98f76ad837f2874a799d"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/nest_common_rooms.json"
+hash = "65e77e98a751b15c5f31f78e7890b4c86c79993d4e64a99b9bc861e1033741ff"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/nest_rooms.json"
+hash = "5c844c51c9be70e7ac5c390bcde7946c321e8872a68738939620e23ed0bf265a"
 
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/rooms/nether_blackstone_common_rooms.json"
@@ -16151,6 +16235,14 @@ hash = "bcc2c94b4ba1d0fe236cf8973288bef3d5819e4d1f9071fb7fa31e564feb4bcd"
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/rooms/omega_rooms_void.json"
 hash = "5a3e12cbce37fe44dc5cd7aa2a9404decdb4c861bd238f0eb6f23645c917db50"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/ossuary_common_rooms.json"
+hash = "59a4f39a5ca34fcdb1753547018ad2044225b4139137cac3d045612fc91e7888"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/ossuary_rooms.json"
+hash = "56549a7c99adc3a45531533593a6862a95c76488017dbd1952edc62ceb1ef931"
 
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/rooms/paradox/idona/challenge/crystal_caves.json"
@@ -16609,6 +16701,22 @@ file = "config/the_vault/gen/1.0/template_pools/vault/rooms/raw_cave_rooms_lvl30
 hash = "e2da4295fc99afa16c42aaa93160b1c409c50c12699d21db465b33c9a22a358d"
 
 [[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/redwood_common_rooms.json"
+hash = "ac388cc4aa3bf060d3d369c5f31234b2a220eb44fbd05ac1e860d6a0d463834c"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/redwood_rooms.json"
+hash = "23cc4c1c42aa551f7a71a97b2b461ce8712fcc4de1e7b819ef48e59be05135e9"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/roses_common_rooms.json"
+hash = "dda52d8ada69c71198b6d865a4aebb169cf8963651397b94a90abb74d8026ee3"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/rooms/roses_rooms.json"
+hash = "69fed566edd226bb86e4e5417dfac1e44e4eb6a90f9639ff06fb5501fd6f1d38"
+
+[[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/rooms/sandy_cave_common_rooms.json"
 hash = "63a74eaaf15873a3ab5101bc61c18f7cfb17f616f57cd4c4e29c919fc3e06105"
 
@@ -16745,6 +16853,10 @@ file = "config/the_vault/gen/1.0/template_pools/vault/rooms/white_rooms.json"
 hash = "b94ffb14096005cf1a7100688f46fd7a8ea4bab1b9518c2620d3c66b141871fb"
 
 [[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/starts/abyssal_trench_starts.json"
+hash = "e261e1f87eaa356e93a8eac0694fe3c96addc387184487fdf9c793ce2f54ecd8"
+
+[[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/starts/alpha_starts.json"
 hash = "bb268072fc5754575f406712d71d7910950ff6c4eaa0b3251561e96832103b7f"
 
@@ -16775,6 +16887,10 @@ hash = "6493b285d5682634a82332f6f9698c4f690670095de1cb09ad46fe572a078fa0"
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/starts/blood_starts.json"
 hash = "703b355b8536e4551e8507e3a1ba0b6ebe29711950c2a7a19e968cad03dae289"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/starts/casino_starts.json"
+hash = "056b304c328e84dbf2ee9126777b298e6cfeb13332e5575fcda41dfc789f5a03"
 
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/starts/cave_deepslate_starts.json"
@@ -16889,6 +17005,10 @@ file = "config/the_vault/gen/1.0/template_pools/vault/starts/intermediary_starts
 hash = "2c285e0da9df2a81119baa032f833e43c037f7ca285e3e11cff688918855e842"
 
 [[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/starts/lantern_court_starts.json"
+hash = "052c1a00554093a06b9b02d9ffbb4fb5702bed09ccb16771dd77da22abc2e267"
+
+[[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/starts/living_cave_starts.json"
 hash = "a88c99f65c17aeb64659f7997c6da1cafcf4b672187d9684a3df1cb44ad9f248"
 
@@ -16905,8 +17025,20 @@ file = "config/the_vault/gen/1.0/template_pools/vault/starts/mesa_starts.json"
 hash = "363bd3a7650a3327caa02c478576cf6019cafbb5f8c2c52d9623f7a0bb35f835"
 
 [[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/starts/mire_starts.json"
+hash = "a56598fba3ac15028f89db27c298e6961da7a0c1107a14e3b0c75406faefe4b5"
+
+[[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/starts/mushroom_starts.json"
 hash = "666418944d86ec3d709cd2a1ad720298c9d8d9ed6e6e174aff98c4339fdc327d"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/starts/neon_starts.json"
+hash = "6af289715c4ac444513aa2703606f9bf8ab7c352bd8be3b1b5aeb8c8d8fdf49f"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/starts/nest_starts.json"
+hash = "8243d6ff98aa3182d106bc08323e31cb7ded587e25c8730d348e940de34d9890"
 
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/starts/nether_blackstone_starts.json"
@@ -16927,6 +17059,10 @@ hash = "24dd92d13b2a49e1b800f891aff7b4fb9bfaa126b5d7520c7825a8e5a6096e84"
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/starts/orcish_starts.json"
 hash = "ca2dde2c3bcf5782329b6d4e34e1589d69ee34311314a50fed6c731753a3af32"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/starts/ossuary_starts.json"
+hash = "9b4c7b489ef133471551a9b51d34503cf5cd551cd7b2fd559f0f5f6dc36db34d"
 
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/starts/plastic_playtime_starts.json"
@@ -16955,6 +17091,14 @@ hash = "7b97af56422c8165617a3a6f902dfec901b768a908f79b5e4e6c9b29b34dd85a"
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/starts/raw_cave_starts.json"
 hash = "9c7d503b8a887b6cecc1fd78db6c39124d29d5112947b83aec8c87fe352b5f62"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/starts/redwood_starts.json"
+hash = "2a77b51a8057ed1a901c41878e7ec2558c5dfa1ba6159ac08c1615cee202e38e"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/starts/roses_starts.json"
+hash = "f231ce2eb871237700c23c7dc7501c017106896f02026bc5f07a8039dc4cf5c4"
 
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/starts/royale_starts.json"
@@ -17045,6 +17189,10 @@ file = "config/the_vault/gen/1.0/template_pools/vault/treasure_rooms/treasure_ro
 hash = "d21c298b70c5acef64e75e25c662aaeeded64960df972c8e97368739b84d11fb"
 
 [[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/abyssal_trench_tunnels.json"
+hash = "b46668f3deb97e9a3660528b94388aaf414fcf1521c769a0eb2bfbe86458987a"
+
+[[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/alpha_tunnels.json"
 hash = "ccfd59c9274cfc4e5a3ecc48222bdbc44d08a318b23dc500aebbd77ebf322928"
 
@@ -17075,6 +17223,10 @@ hash = "31f3dd931102926e6393ffa5852ab4f1c74330e774921c1c7b46ca3f29043275"
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/blood_tunnels.json"
 hash = "fa399d5af3a20ee2acd166a231da7ff1131de988369b7c3bb82d03d0194e2a50"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/casino_tunnels.json"
+hash = "0b94ee275b80be6b8f24088d24029ef509a691d9d3d56f094bad0adb0d0bf8b4"
 
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/cave_deepslate_tunnels.json"
@@ -17189,6 +17341,10 @@ file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/intermediary_tunne
 hash = "ecc28ea6d5d93d5e184c76f5941e0c059f33b7ccfb8549919e272344c4395193"
 
 [[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/lantern_court_tunnels.json"
+hash = "f24ff7ed56f33666cbc1de6f8175918e7a106cc8dea55d972e940f13627e52d7"
+
+[[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/living_cave_tunnels.json"
 hash = "dc8e39961e43bd8bbf7a54151b26b974cccef6650f5cd3f80ee28c7fb848d180"
 
@@ -17205,8 +17361,20 @@ file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/mesa_tunnels.json"
 hash = "3eb850f2cf7baaa388cbdd6b6be991971196053b2cdcbbe1fc330ceae830dac1"
 
 [[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/mire_tunnels.json"
+hash = "5d4a43f079493c3dc2731bbe952f588a335dea09b5e99731e3e2c0247e7ee534"
+
+[[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/mushroom_tunnels.json"
 hash = "3117d45361fe65756ac00ce7770be49f4de084332908e72debe945750f69f725"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/neon_tunnels.json"
+hash = "6fcc3e12cd9763a628c0cadb5b07dd830f7e377c9ef0e7936e129409e6e57d11"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/nest_tunnels.json"
+hash = "3b93652d7ab978277f35831d672ed246c4e44fe8b39707cd7cbabb69cdb9499f"
 
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/nether_blackstone_tunnels.json"
@@ -17227,6 +17395,10 @@ hash = "1aa575764cc30ac3a6220363b0ad3c661edcdba63b363ab378a0f4c7a9ce6588"
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/orcish_tunnels.json"
 hash = "9a2133af36023f652e10ff3d1a37e110ac06c2a777290bfb3719399b046cb7b4"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/ossuary_tunnels.json"
+hash = "5f59507a138d73bcfc7d8339c8ab1f4d8d03953182e82b0ecc7e3b0dbdb960f2"
 
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/plastic_playtime_tunnels.json"
@@ -17255,6 +17427,14 @@ hash = "8a80e6cbe4ed16610f532bdc7c824d9f3f0865856e662d622e30f1259a45e75b"
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/raw_cave_tunnels.json"
 hash = "1056e1510aa8ccadc4e504e7f450124c9f92b85b88d73f2e3f930f88d2407a76"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/redwood_tunnels.json"
+hash = "25de93be94e0b87b006fde50f1f9319f5b19e3a4761da8aa2225dce168cb7c94"
+
+[[files]]
+file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/roses_tunnels.json"
+hash = "4b2671d16bfbf18b8d81c188a095fb6189907cffb66e35c261bf40ea2b8f75a1"
 
 [[files]]
 file = "config/the_vault/gen/1.0/template_pools/vault/tunnels/sandy_cave_tunnels.json"
@@ -17337,6 +17517,10 @@ file = "config/the_vault/gen/1.0/template_pools/vault/vendor_rooms/vendor_rooms.
 hash = "be9bdfd9937ed80ca0e6e00556739e6fbfd95fa137766d475be6d493505865f2"
 
 [[files]]
+file = "config/the_vault/gen/1.0/themes/classic_vault_abyssal_trench.json"
+hash = "9a1f6d798769bd28da88cd6afd7a720fbe7493ed88cb9c506ad00e579c59e412"
+
+[[files]]
 file = "config/the_vault/gen/1.0/themes/classic_vault_alpha.json"
 hash = "236b9dbe769c3a8902c139b66732869bec082fa29e6e424c9529f92f53701b3f"
 
@@ -17363,6 +17547,10 @@ hash = "eadd8bc18f449f924f314043438f736a0c5c5e4b8eab1d2d7f512586650aa094"
 [[files]]
 file = "config/the_vault/gen/1.0/themes/classic_vault_blood_moon.json"
 hash = "d203c3a4840ea1da211b338582eaf2690e33e54701ebb84daf7a85e2e0333c9f"
+
+[[files]]
+file = "config/the_vault/gen/1.0/themes/classic_vault_casino.json"
+hash = "13c49acde3b0ccd2a0e7161fe3c8989b9877f7298ef8409fcb6bf70db2b33897"
 
 [[files]]
 file = "config/the_vault/gen/1.0/themes/classic_vault_cave.json"
@@ -17473,6 +17661,10 @@ file = "config/the_vault/gen/1.0/themes/classic_vault_intermediary.json"
 hash = "f0d326ffb1373f8eb8dea01f397da8185a7e4122820b6e2c52aad1900fff05f4"
 
 [[files]]
+file = "config/the_vault/gen/1.0/themes/classic_vault_lantern_court.json"
+hash = "cb5d0f45e8f7c341a4fc0216e50fa7713f24e29aa9a606ff30ba4d06f755ec00"
+
+[[files]]
 file = "config/the_vault/gen/1.0/themes/classic_vault_living_cave.json"
 hash = "32a8181dd8961872578bfc365717ce41a8e701649baa91584a7a6732422c9ee1"
 
@@ -17489,8 +17681,20 @@ file = "config/the_vault/gen/1.0/themes/classic_vault_mesa.json"
 hash = "372f8cc37106ad81934e0e9fe6b5ae2e9caa2ef253406c7e1fc0882c1e2fe14d"
 
 [[files]]
+file = "config/the_vault/gen/1.0/themes/classic_vault_mire.json"
+hash = "e25cf7a9ba831e63ef6f036efdf69d385c32efccdde6a6b3dadafa7dcd5b0f3e"
+
+[[files]]
 file = "config/the_vault/gen/1.0/themes/classic_vault_mushroom.json"
 hash = "7d55894d395303e6fc520ec8939973a1f1bf1b664b98ec505a6b4a4f9af84df6"
+
+[[files]]
+file = "config/the_vault/gen/1.0/themes/classic_vault_neon.json"
+hash = "bf11c8fb91552cdf5ff408e700bd2b38a2323b91213ff0079c43120a97f22e52"
+
+[[files]]
+file = "config/the_vault/gen/1.0/themes/classic_vault_nest.json"
+hash = "1d11b521573933202fbdd4c80ce2a7058e9a4729c528bc6b6b428b1212d91359"
 
 [[files]]
 file = "config/the_vault/gen/1.0/themes/classic_vault_nether_blackstone.json"
@@ -17509,6 +17713,10 @@ file = "config/the_vault/gen/1.0/themes/classic_vault_nether_warped.json"
 hash = "1dc0fbb352e3eb3e6caa4572dcff0d3795e4d99208987767789dda291737ac5a"
 
 [[files]]
+file = "config/the_vault/gen/1.0/themes/classic_vault_ossuary.json"
+hash = "130aaee86ee9327eb0d61c031a94342457702691b28d2e6ba8fd6c97d98427e5"
+
+[[files]]
 file = "config/the_vault/gen/1.0/themes/classic_vault_plastic.json"
 hash = "2944d5acd0f2f69b530f0bac2393332e1a35d8a173555018497eeeac76f6532f"
 
@@ -17523,6 +17731,14 @@ hash = "551118c57d8c1871075c20e6708ee3138f47fe418a0faf8a506366eb184d329b"
 [[files]]
 file = "config/the_vault/gen/1.0/themes/classic_vault_pumpking_hollow_court.json"
 hash = "20394df080eb2654ad672bd4fd0fd4ad82a8e4450c75de00c25e58eeb0cda50d"
+
+[[files]]
+file = "config/the_vault/gen/1.0/themes/classic_vault_redwood.json"
+hash = "c1444a528c3dad756dc4a4adf05b05d66b9ffde97b4b61dd09799dee8048fbd0"
+
+[[files]]
+file = "config/the_vault/gen/1.0/themes/classic_vault_roses.json"
+hash = "f48cf2a997dd8ed04e2593978002af489144d90a0df5a688bee61283316b148f"
 
 [[files]]
 file = "config/the_vault/gen/1.0/themes/classic_vault_sandy_cave.json"
@@ -17750,7 +17966,7 @@ hash = "4c7538294bb7c4f6e7b480e462c8788f6512f3e94c50174131123c760ddb9b54"
 
 [[files]]
 file = "config/the_vault/gen/palettes.json"
-hash = "d1cb7166a06e94922214cb8cdb78e0c400546b1bd766a0d9594277a0285884cf"
+hash = "f0eae8eb226f09fc32a68370d40ac074a78365fcdc79b3f70026883e3a9fff1b"
 
 [[files]]
 file = "config/the_vault/gen/room_level_lock.json"
@@ -17762,7 +17978,7 @@ hash = "d47994d553e6a60ee03e99278a3ef7e76eee06ca73fb3bcb5f1758e75aca251c"
 
 [[files]]
 file = "config/the_vault/gen/template_pools.json"
-hash = "98af2dbba69ef2df5e951b0fd74233093de94cb208ebadcb82b4df377102a536"
+hash = "a512da0e1fffa545e8215018269cf89d4747a577fc5a41caf91787481142f18c"
 
 [[files]]
 file = "config/the_vault/gen/templates.json"
@@ -17770,7 +17986,7 @@ hash = "ced118f42ce767061c19e96fe1e5b8735f6b1ea611a28e41062932a7691f71d1"
 
 [[files]]
 file = "config/the_vault/gen/themes.json"
-hash = "b8edb204b917cbf6d8a149fd27f91efe37989d95259a40c10d2263d6f7f5093b"
+hash = "dfc420236fc676d5f38ccccbef374f3d7bc12e7ffe06834493166a8164dcb701"
 
 [[files]]
 file = "config/the_vault/god_shop.json"
@@ -18370,7 +18586,7 @@ hash = "64e0e34b9d4bc78a036d8bbbd2dab83786579c4d36ce355a2b65aa37d8beae23"
 
 [[files]]
 file = "config/the_vault/theme_augment_lore.json"
-hash = "180b460cb8163439a1d7fc97b7efbac96c3a998c4b98b57f72e4068ce347ee35"
+hash = "605fa9da8bc430e2c2a19eb118667a09cdb5866f55c86837c537fe0d9b437150"
 
 [[files]]
 file = "config/the_vault/tile_groups.json"
@@ -18470,7 +18686,7 @@ hash = "c8175986d3c2786091a83a8c2e79ff5dbcddd98fbf7441ee1289465342e3d261"
 
 [[files]]
 file = "config/the_vault/vault_crystal.json"
-hash = "3fd0385a85e8f8f1b3b94c34a575a405e900636087b0ddb64203d258e1b75cd1"
+hash = "41d4a77da2a507f72da16cd6f150480ad29b9791749a4b65126ec00a6a4ff140"
 
 [[files]]
 file = "config/the_vault/vault_crystal_catalyst_modifiers.json"
@@ -18610,7 +18826,7 @@ hash = "b3edc988c4572d7bff65b9aadb2d21b897fc378d95beb7b0af526b3618d3847e"
 
 [[files]]
 file = "config/the_vault/void_crucible.json"
-hash = "9455e5f121483059ac6066848b1cb5d7df7cc7dad9bea597cde354da6b800a9c"
+hash = "b46111ea889ba4e3ac8ae6aa85426d4388ad9a2aaf79c412c948d92fa3e34b1c"
 
 [[files]]
 file = "config/the_vault/void_crucible/crystal_caves.json"
@@ -21543,7 +21759,7 @@ hash = "2e5800269e07ffc0ded6046d637de6b2b91de61838024c54eb3b2ee67394be8a"
 
 [[files]]
 file = "mods/the_vault-1.18.2-3.21.77.jar"
-hash = "2b44afcffc6c296312ed452152941f4fd98d619b64a44942093189c258fe7eb6"
+hash = "16d0d3a6e782ac9da526ca1adfcede6a890f54f9be7bb464ae84d3dd22ecf1f2"
 
 [[files]]
 file = "mods/thermal_expansion-1.18.2-9.2.2.24.jar"

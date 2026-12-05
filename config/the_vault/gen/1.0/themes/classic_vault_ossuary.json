@@ -1,0 +1,36 @@
+{
+  "type": "classic_vault",
+  "starts": "the_vault:vault/starts/ossuary_starts",
+  "rooms": "the_vault:vault/rooms/ossuary_rooms",
+  "tunnels": "the_vault:vault/tunnels/ossuary_tunnels",
+  "ambient_light": 0.18,
+  "fog_color": 3812898,
+  "grass_color": 9075285,
+  "foliage_color": 7233600,
+  "water_color": 4076580,
+  "water_fog_color": 2234898,
+  "particle": "minecraft:white_ash",
+  "particle_probability": 0.003,
+  "ambient_sounds": [
+    {
+      "sound": "minecraft:ambient.soul_sand_valley.additions",
+      "min_rate": 300,
+      "max_rate": 800
+    },
+    {
+      "sound": "minecraft:block.bone_block.step",
+      "min_rate": 500,
+      "max_rate": 1100
+    },
+    {
+      "sound": "the_vault:voices",
+      "min_rate": 2400,
+      "max_rate": 4800
+    },
+    {
+      "sound": "minecraft:ambient.cave",
+      "min_rate": 900,
+      "max_rate": 1600
+    }
+  ]
+}

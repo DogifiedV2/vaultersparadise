@@ -1,0 +1,36 @@
+{
+  "type": "classic_vault",
+  "starts": "the_vault:vault/starts/abyssal_trench_starts",
+  "rooms": "the_vault:vault/rooms/abyssal_trench_rooms",
+  "tunnels": "the_vault:vault/tunnels/abyssal_trench_tunnels",
+  "ambient_light": 0.12,
+  "fog_color": 397855,
+  "grass_color": 2046522,
+  "foliage_color": 1782576,
+  "water_color": 731722,
+  "water_fog_color": 266786,
+  "particle": "minecraft:glow",
+  "particle_probability": 0.004,
+  "ambient_sounds": [
+    {
+      "sound": "minecraft:ambient.underwater.loop.additions",
+      "min_rate": 120,
+      "max_rate": 400
+    },
+    {
+      "sound": "minecraft:ambient.underwater.loop.additions.rare",
+      "min_rate": 600,
+      "max_rate": 1200
+    },
+    {
+      "sound": "minecraft:ambient.underwater.loop.additions.ultra_rare",
+      "min_rate": 1500,
+      "max_rate": 2600
+    },
+    {
+      "sound": "minecraft:block.conduit.ambient.short",
+      "min_rate": 900,
+      "max_rate": 1800
+    }
+  ]
+}

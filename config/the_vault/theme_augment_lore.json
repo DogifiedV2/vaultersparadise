@@ -4144,7 +4144,9 @@
       "the_vault:classic_vault_cave",
       "the_vault:classic_vault_cave_deepslate",
       "the_vault:classic_vault_cave_geode",
-      "the_vault:classic_vault_cave_wasteland"
+      "the_vault:classic_vault_cave_wasteland",
+      "the_vault:classic_vault_ossuary",
+      "the_vault:classic_vault_nest"
     ],
     "Saltshade": [
       "the_vault:classic_vault_beach",
@@ -4152,11 +4154,13 @@
       "the_vault:classic_vault_shipwreck",
       "the_vault:classic_vault_haunted",
       "the_vault:classic_vault_sea_floor",
-      "the_vault:classic_vault_season_summer"
+      "the_vault:classic_vault_season_summer",
+      "the_vault:classic_vault_abyssal_trench"
     ],
     "Bloodveil": [
       "the_vault:classic_vault_blood_moon",
-      "the_vault:classic_vault_blood"
+      "the_vault:classic_vault_blood",
+      "the_vault:classic_vault_roses"
     ],
     "Snowfell": [
       "the_vault:classic_vault_aurora_cave",
@@ -4168,7 +4172,10 @@
       "the_vault:classic_vault_lush_cave",
       "the_vault:classic_vault_living_cave",
       "the_vault:classic_vault_season_spring",
-      "the_vault:classic_vault_temple"
+      "the_vault:classic_vault_temple",
+      "the_vault:classic_vault_mire",
+      "the_vault:classic_vault_lantern_court",
+      "the_vault:classic_vault_redwood"
     ],
     "Sporegrove": [
       "the_vault:classic_vault_mushroom",
@@ -4180,14 +4187,16 @@
       "the_vault:classic_vault_nether_crimson",
       "the_vault:classic_vault_nether_warped",
       "the_vault:classic_vault_nether_blackstone",
-      "the_vault:classic_vault_nether_soul"
+      "the_vault:classic_vault_nether_soul",
+      "the_vault:classic_vault_casino"
     ],
     "Void": [
       "the_vault:classic_vault_void",
       "the_vault:classic_vault_factory_void",
       "the_vault:classic_vault_end_void",
       "the_vault:classic_vault_meltdown",
-      "the_vault:classic_vault_starless_keep"
+      "the_vault:classic_vault_starless_keep",
+      "the_vault:classic_vault_neon"
     ],
     "Candoria": [
       "the_vault:classic_vault_sweet",

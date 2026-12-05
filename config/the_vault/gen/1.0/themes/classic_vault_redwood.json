@@ -1,0 +1,31 @@
+{
+  "type": "classic_vault",
+  "starts": "the_vault:vault/starts/redwood_starts",
+  "rooms": "the_vault:vault/rooms/redwood_rooms",
+  "tunnels": "the_vault:vault/tunnels/redwood_tunnels",
+  "ambient_light": 0.35,
+  "fog_color": 9214546,
+  "grass_color": 5143086,
+  "foliage_color": 3103266,
+  "water_color": 3037770,
+  "water_fog_color": 1980976,
+  "particle": "minecraft:dust_color_transition 0.95 0.85 0.4 0.7 0.65 0.75 0.3",
+  "particle_probability": 0.002,
+  "ambient_sounds": [
+    {
+      "sound": "minecraft:entity.parrot.ambient",
+      "min_rate": 300,
+      "max_rate": 900
+    },
+    {
+      "sound": "the_vault:hollow_wind",
+      "min_rate": 600,
+      "max_rate": 1400
+    },
+    {
+      "sound": "minecraft:block.grass.step",
+      "min_rate": 200,
+      "max_rate": 600
+    }
+  ]
+}

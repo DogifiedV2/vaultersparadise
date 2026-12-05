@@ -1,0 +1,31 @@
+{
+  "type": "classic_vault",
+  "starts": "the_vault:vault/starts/neon_starts",
+  "rooms": "the_vault:vault/rooms/neon_rooms",
+  "tunnels": "the_vault:vault/tunnels/neon_tunnels",
+  "ambient_light": 0.15,
+  "fog_color": 1708086,
+  "grass_color": 2763338,
+  "foliage_color": 2763338,
+  "water_color": 2759258,
+  "water_fog_color": 1182250,
+  "particle": "minecraft:falling_water",
+  "particle_probability": 0.006,
+  "ambient_sounds": [
+    {
+      "sound": "minecraft:weather.rain",
+      "min_rate": 60,
+      "max_rate": 140
+    },
+    {
+      "sound": "minecraft:block.beacon.ambient",
+      "min_rate": 200,
+      "max_rate": 500
+    },
+    {
+      "sound": "minecraft:block.respawn_anchor.ambient",
+      "min_rate": 600,
+      "max_rate": 1400
+    }
+  ]
+}

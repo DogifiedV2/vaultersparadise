@@ -1,0 +1,36 @@
+{
+  "type": "classic_vault",
+  "starts": "the_vault:vault/starts/mire_starts",
+  "rooms": "the_vault:vault/rooms/mire_rooms",
+  "tunnels": "the_vault:vault/tunnels/mire_tunnels",
+  "ambient_light": 0.25,
+  "fog_color": 4869686,
+  "grass_color": 6187822,
+  "foliage_color": 4938278,
+  "water_color": 4867366,
+  "water_fog_color": 3025944,
+  "particle": "minecraft:dust_color_transition 0.78 0.92 0.3 0.8 0.42 0.52 0.12",
+  "particle_probability": 0.0015,
+  "ambient_sounds": [
+    {
+      "sound": "the_vault:block.firefly_bush.idle",
+      "min_rate": 80,
+      "max_rate": 260
+    },
+    {
+      "sound": "minecraft:block.bubble_column.bubble_pop",
+      "min_rate": 200,
+      "max_rate": 600
+    },
+    {
+      "sound": "minecraft:block.wet_grass.step",
+      "min_rate": 300,
+      "max_rate": 700
+    },
+    {
+      "sound": "minecraft:ambient.cave",
+      "min_rate": 900,
+      "max_rate": 1600
+    }
+  ]
+}
