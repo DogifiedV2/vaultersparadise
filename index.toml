@@ -3389,6 +3389,10 @@ file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/co
 hash = "06f7521f85c2789fdd5816753ab717c7d0ce88b2521957d6ae11ae0d1185293b"
 
 [[files]]
+file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/crucible/crucible_vfx.png"
+hash = "2b1f5645ec159096081bb150f6813f71ae86e93f1bdfd03b4f17d66c2a53c8de"
+
+[[files]]
 file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/herald/herald_vfx.png"
 hash = "b74ea9ce7f3dad79ee3eccdc6194ead709acbc9e6dfd3b866e8ad4e80f8178ae"
 
@@ -4045,6 +4049,10 @@ file = "config/the_vault/consumables.json"
 hash = "15ed52f147c840260b42e3b3c1fa6cfbe677b805ea43570ca932931611690f53"
 
 [[files]]
+file = "config/the_vault/crucible.json"
+hash = "710fc3a2868ee958c3049bbd9684b00f7f359fa61792be56584b090541a7b2b1"
+
+[[files]]
 file = "config/the_vault/cryo_chamber.json"
 hash = "36cd5cd9078339bc9a547551a92ad7e84e3e706fcf7c0b6c7d1538b047d48a86"
 
@@ -4094,7 +4102,7 @@ hash = "e3cc18f36f5e12cb3fa0733ec8d80e56f1711089e588e02fb2b551a1b8c53e57"
 
 [[files]]
 file = "config/the_vault/entity_groups.json"
-hash = "4da1610a8f5d8a8cedcfcfda3c185e246dff31205ae09cc60b75090674b05335"
+hash = "15751e87e8d318786ea14476151a2e355465cfcdeefb6594ceb0f1b54951d0cd"
 
 [[files]]
 file = "config/the_vault/entity_hitbox_offsets.json"
@@ -5965,6 +5973,10 @@ file = "config/the_vault/gen/1.0/palettes/generic/ice_elite_spawners.json"
 hash = "19934abe132bd0b84681ddcbb835e21e270efc220e9ee2b753d5313df7bcab6e"
 
 [[files]]
+file = "config/the_vault/gen/1.0/palettes/generic/idona_elite_spawners.json"
+hash = "b960519dbe0e827501159a2470f45604fd34e29dda35dc5398db5948ec6162a6"
+
+[[files]]
 file = "config/the_vault/gen/1.0/palettes/generic/living_chest_placeholder.json"
 hash = "7caf720b82e6c62aa137d2aaec6a63037c203b2277b5332a55437bdc7a96a4bf"
 
@@ -6155,6 +6167,10 @@ hash = "7b8fe6ec46a91d5d7436ae1cb3b9312673e072532f1ff1e43cb5969e9199b3bf"
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/generic/spawners/ice_mobs.json"
 hash = "de194dff55916a3e6315ef5b0e07b5ed97639a835a254055274663f19abba177"
+
+[[files]]
+file = "config/the_vault/gen/1.0/palettes/generic/spawners/idona_mobs.json"
+hash = "0ac26dcf5d743c98ee40b91618a410d463efc3f35a7c096a3559ea632a28b929"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/generic/spawners/lush_cave_mobs.json"
@@ -7434,7 +7450,7 @@ hash = "deb1b2f2eb8ca62feb8ba82fbe22473cbeb443bd5d72c65f46046787df06dccf"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/universal_idona_normal.json"
-hash = "f747a1bc62a94cec6f78a64341ba4675d3f7e83a6a21368ec1c8be2c1b990d0e"
+hash = "91b99ef47ee85a8e2060987b770854e7110b238534a6e4b692003ca017319ef9"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/universal_intermediary.json"
@@ -17734,7 +17750,7 @@ hash = "4c7538294bb7c4f6e7b480e462c8788f6512f3e94c50174131123c760ddb9b54"
 
 [[files]]
 file = "config/the_vault/gen/palettes.json"
-hash = "2e90de4bcc8c2b7d8568b619e4078843d857c9aeafdd6a27f7e3916be1a7070e"
+hash = "d1cb7166a06e94922214cb8cdb78e0c400546b1bd766a0d9594277a0285884cf"
 
 [[files]]
 file = "config/the_vault/gen/room_level_lock.json"
@@ -18150,7 +18166,7 @@ hash = "9153bdaf5e52812503b667492d4c2f98038ea42c3055fdcebfda4f2a61de1889"
 
 [[files]]
 file = "config/the_vault/pickup_tiers.json"
-hash = "0655bd0da2cdbd5c9e9e92d629ae7abc175de6c402183d4c09a109ed1ae04f67"
+hash = "3b7469d8f08b3f494eec71d94e4c98745d6851344fa4a49958bd0aef4133ce2e"
 
 [[files]]
 file = "config/the_vault/player_capes.json"
@@ -18454,7 +18470,7 @@ hash = "c8175986d3c2786091a83a8c2e79ff5dbcddd98fbf7441ee1289465342e3d261"
 
 [[files]]
 file = "config/the_vault/vault_crystal.json"
-hash = "dc7d77e6d0df70600060f61ebee645fd1e8e3c675535adc026cdfc2552713d3b"
+hash = "3fd0385a85e8f8f1b3b94c34a575a405e900636087b0ddb64203d258e1b75cd1"
 
 [[files]]
 file = "config/the_vault/vault_crystal_catalyst_modifiers.json"
@@ -18502,7 +18518,7 @@ hash = "163b14896fafa59c009b7f3b558609b446986a11746d256fb4a96f52425d4758"
 
 [[files]]
 file = "config/the_vault/vault_mobs.json"
-hash = "99aa0cc84ecd58be368f4f96338555fe18341d6e5b4f06a215a1cdc892b98f05"
+hash = "ccd420cb9dfef01d861e1d430feacf98d34e52a47fa7d0f01ea168df478956c2"
 
 [[files]]
 file = "config/the_vault/vault_mobs_gear.json"
@@ -21527,7 +21543,7 @@ hash = "2e5800269e07ffc0ded6046d637de6b2b91de61838024c54eb3b2ee67394be8a"
 
 [[files]]
 file = "mods/the_vault-1.18.2-3.21.77.jar"
-hash = "7080dcd81a9e2db0ceb276d133c2aeee776c6302cc42473f9f3c85bc7c4e214a"
+hash = "997dc868897cfb5492c8715dd82a7f13a8ee1de207ef79399d03fb933fa4082e"
 
 [[files]]
 file = "mods/thermal_expansion-1.18.2-9.2.2.24.jar"
