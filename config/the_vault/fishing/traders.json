@@ -131,6 +131,7 @@
         "type": "boat_addons",
         "offers": 3,
         "price_multiplier": 0.8,
+        "repair_price_per_hull_point_by_band": [0, 5, 15, 30],
         "pool": {
           "speed": 10,
           "plating": 10,
