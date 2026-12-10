@@ -18953,13 +18953,12 @@ hash = "05fb1151fb332f3a02342037eb298740ac0f4ebfb7681a659c58f53343285918"
 metafile = true
 
 [[files]]
-file = "mods/vault-render-optimization.pw.toml"
-hash = "d099c546d771208468024bed67993a1ea1187005127f41ffaf28f9c0f45dc2cd"
-metafile = true
-
-[[files]]
 file = "mods/vault_hunters_item_sorting-3.1.0.jar"
 hash = "720af3578d6be80584f203bcd77a01cc91b41501922d02c88a10163bcb44277f"
+
+[[files]]
+file = "mods/vault_render_optimization.2.0.3.jar"
+hash = "635c0e77eb9847c9da5afc71e1e7c5438e74b33d4c234a2bf3c4c1bf32facd2a"
 
 [[files]]
 file = "mods/vaultadditions-1.21.49.jar"
