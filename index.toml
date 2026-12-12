@@ -19037,6 +19037,10 @@ file = "config/vault_hunters_jewel_sorting.toml"
 hash = "dbf37c560d621956e3a6ee8bd9c3198abdfc863d060a70e876b329f7841b87f3"
 
 [[files]]
+file = "config/vault_render_optimization-client.toml"
+hash = "9097c7b708e1c12bcf2b15c7612aac717a5a473b6ff88b899785f4e051baca05"
+
+[[files]]
 file = "config/vaultintegrations/altar_conduit.json"
 hash = "6be6e956e6daa5d6d2b7a2eed01072ef61366eceffd4ade443ab199888a53d8a"
 
@@ -21889,7 +21893,7 @@ metafile = true
 
 [[files]]
 file = "mods/vault-render-optimization.pw.toml"
-hash = "48dba31dbdb9c9f6496d6ecbf3457124ed6d67b96417c366bc49f76ba8e0c5dd"
+hash = "7d18a1280106e9958b591788c76b88f7f505738e91bb0eb0e86c448dc84710cf"
 metafile = true
 
 [[files]]
