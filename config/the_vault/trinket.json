@@ -30,7 +30,7 @@
     "the_vault:centipede_feet": {
       "weight": 10,
       "name": "Sticky",
-      "effectText": "Jump towards walls to latch on to them, letting you climb them!",
+      "effectText": "Hold jump while facing a wall to climb it. Jump while looking away to kick off. Hold jump as you glide into a wall to grab it instead of taking damage.",
       "color": 3304444,
       "minCraftedUses": 12,
       "maxCraftedUses": 12,
@@ -69,9 +69,35 @@
       }
     },
     "the_vault:ender_anchor": {
-      "weight": 0,
-      "name": "Ender Anchor",
-      "effectText": "Makes items automatically teleport to you when in range of your Magnet",
+      "weight": 10,
+      "name": "Tailwind",
+      "effectText": "Sprint to build speed, up to +30% Movement Speed. You jump higher at full speed.",
+      "color": 3304444,
+      "minCraftedUses": 12,
+      "maxCraftedUses": 12,
+      "minUses": 20,
+      "maxUses": 30,
+      "config": {
+        "curiosSlot": "blue_trinket"
+      }
+    },
+    "the_vault:slide": {
+      "weight": 10,
+      "name": "Slippy",
+      "effectText": "Sneak while sprinting to slide. You keep your speed and slide over ledges.",
+      "color": 3304444,
+      "minCraftedUses": 12,
+      "maxCraftedUses": 12,
+      "minUses": 20,
+      "maxUses": 30,
+      "config": {
+        "curiosSlot": "blue_trinket"
+      }
+    },
+    "the_vault:cloudy": {
+      "weight": 10,
+      "name": "Cloudy",
+      "effectText": "Jump eight more times in mid air. Hold jump to keep going. With a Prismatic Feather worn, a jump while not sprinting is a big feather jump and uses three.",
       "color": 3304444,
       "minCraftedUses": 12,
       "maxCraftedUses": 12,
@@ -206,7 +232,6 @@
         "curiosSlot": "blue_trinket"
       }
     },
-    
     "the_vault:high_heels": {
       "weight": 10,
       "name": "The Frog",
@@ -269,7 +294,7 @@
       "config": {
         "effect": "",
         "addedAmplifier": 1,
-		    "radius": 16,
+        "radius": 16,
         "curiosSlot": "blue_trinket"
       }
     },
@@ -405,7 +430,7 @@
     "the_vault:slimey": {
       "weight": 10,
       "name": "Slimey",
-      "effectText": "Negate all fall damage and bounce when you hit the floor",
+      "effectText": "Hold jump as you land to bounce back up instead of taking fall damage",
       "color": 3304444,
       "minCraftedUses": 12,
       "maxCraftedUses": 12,
