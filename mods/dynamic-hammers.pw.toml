@@ -3,11 +3,6 @@ filename = "dynamichammer-0.1.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "2f6490505f3a88e6ba40b0a49221a03a974f1fce"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8939064
-project-id = 1705407
+url = "https://mediafilez.forgecdn.net/files/8939/64/dynamichammer-0.1.1.jar"
+hash-format = "sha256"
+hash = "46a0e89a36d250f15a1d39c778fa1935f0e1b68af7564f8b855dd282f829a725"

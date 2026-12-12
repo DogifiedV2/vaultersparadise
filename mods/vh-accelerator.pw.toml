@@ -3,11 +3,6 @@ filename = "VH-Accelerator-1.4.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "ce4c925340608c43d337073a225ef92273e57fc7"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 10224474
-project-id = 1629601
+url = "https://mediafilez.forgecdn.net/files/10224/474/VH-Accelerator-1.4.0.jar"
+hash-format = "sha256"
+hash = "70e64a847e9cbdd49be10047bea162a463c78a71746ace6c17ecc383c368b9b8"
