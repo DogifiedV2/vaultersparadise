@@ -955,11 +955,7 @@
         "level": 0,
         "pool": [
           {
-            "value": "the_vault:raid_vault_base_orcish",
-            "weight": 1
-          },
-          {
-            "value": "the_vault:raid_vault_base_easter",
+            "value": "the_vault:raid_vault_arena",
             "weight": 1
           }
         ]
@@ -970,11 +966,7 @@
         "level": 0,
         "pool": [
           {
-            "value": "the_vault:raid_vault_infinite_orcish",
-            "weight": 1
-          },
-          {
-            "value": "the_vault:raid_vault_infinite_easter",
+            "value": "the_vault:raid_vault_arena",
             "weight": 1
           }
         ]

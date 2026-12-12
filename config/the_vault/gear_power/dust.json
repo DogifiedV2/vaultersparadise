@@ -1,0 +1,49 @@
+{
+  "completion": 28,
+  "objectiveFullyDone": 8,
+  "perDungeonCleared": 4,
+  "maxDungeonsCleared": 3,
+  "perChampionKilled": 1,
+  "maxChampionsKilled": 5,
+  "difficultyMultipliers": {
+    "piece_of_cake": 1.0,
+    "easy": 1.0,
+    "normal": 1.0,
+    "hard": 1.25,
+    "impossible": 1.5,
+    "fragged": 1.5
+  },
+  "minPresenceShare": 0.5,
+  "payingObjectives": [
+    "scavenger",
+    "elixir",
+    "monolith",
+    "bingo",
+    "scavenger_bingo",
+    "rune_boss",
+    "boss",
+    "borrowed_time",
+    "seal_of_time",
+    "witch_brew",
+    "escort",
+    "reaper",
+    "live_wire_trial",
+    "live_wire",
+    "crucible",
+    "bloodbath",
+    "raid"
+  ],
+  "fullObjective": {
+    "bingoLines": 3,
+    "elixirOverflowTiers": 0,
+    "brazierKindling": 0
+  },
+  "excludedModifierPrefixes": [
+    "the_vault:overvault_portal"
+  ],
+  "sealOfTimeGrowthPerBand": 2.5,
+  "sealOfTimeBaseDust": 252,
+  "sealOfTimeRunCap": 600,
+  "escortDust": 120,
+  "reaperTierDust": [16, 56, 92, 128]
+}
