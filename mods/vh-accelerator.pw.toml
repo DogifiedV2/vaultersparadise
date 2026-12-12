@@ -2,6 +2,7 @@ name = "VH Accelerator"
 filename = "VH-Accelerator-1.4.0.jar"
 side = "both"
 
+# Keep the direct URL: unsup splits eight-digit CurseForge file IDs incorrectly.
 [download]
 url = "https://mediafilez.forgecdn.net/files/10224/474/VH-Accelerator-1.4.0.jar"
 hash-format = "sha256"
