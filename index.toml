@@ -5377,6 +5377,14 @@ file = "config/the_vault/gen/1.0/loot_tables/treasure_chest_0.json"
 hash = "9152dc8b1c9dd5a23112f62b53f5e02b76dda62296e8eab6d7ef677d2646d0b1"
 
 [[files]]
+file = "config/the_vault/gen/1.0/loot_tables/treasure_chest_100.json"
+hash = "4c0c50dbb2e3a2e37ecba5037c224ad0895ce18fffc04deb589838731557fc7a"
+
+[[files]]
+file = "config/the_vault/gen/1.0/loot_tables/treasure_chest_100_objective.json"
+hash = "66f0c9bebc188aa3e0291378b28fd8d8dd38e112ebb6ab2c96e19b0dcc35dfbd"
+
+[[files]]
 file = "config/the_vault/gen/1.0/loot_tables/treasure_chest_101.json"
 hash = "56762857f1e33464300115620f0070f3f6db69e2f8f2e357da80c20ededb1807"
 
@@ -6810,7 +6818,7 @@ hash = "795829bc3ef3cc3e080a127f2477886c806698d54091c26d2c29b634a5065647"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/nonparadox/raid/wendarr.json"
-hash = "eb2eff560902fe035c8eb2d1a50f5ef910bf4ad4c79640ad0b88542efe889e2e"
+hash = "2ce77126fec6e4a4c3a46440e84053fe3cacb50d575606d3b9faa35578c6167c"
 
 [[files]]
 file = "config/the_vault/gen/1.0/palettes/nonparadox/vendor/idona.json"
@@ -18042,7 +18050,7 @@ hash = "231ec6b63701b24b92a1aa60f839a96eac8606e06622cb7318c1512906faddd6"
 
 [[files]]
 file = "config/the_vault/gen/loot_tables.json"
-hash = "986a6115b37b22ae674fb5ac06fe686c572dc3f1cb32450b1f392f3ea8217b50"
+hash = "984065eef307acb06ca5d570e1656e15a56da778a7fdd4baa5a5fd46f7b65efb"
 
 [[files]]
 file = "config/the_vault/gen/palettes.json"
@@ -18374,7 +18382,7 @@ hash = "31e0e5388c09093af30c5768bbfe75eaae504cdf6b77f7ae7116971f9708db3a"
 
 [[files]]
 file = "config/the_vault/loot_info.json"
-hash = "3d928d1d4d861ee5af7b824300c7e1637c834d9021eb7ac410c610f82f747685"
+hash = "dbfc7a32e6a9dbc22d1e7e14b4531e0077466ab7ddda2ea1fa92bd5c19db0c96"
 
 [[files]]
 file = "config/the_vault/loot_table.json"
@@ -21440,6 +21448,11 @@ file = "mods/deimos-1.18.2-forge-2.4.jar"
 hash = "eb8a2f57362f826a546832e997db9f33dfc8279d348188f278d6371969baccd5"
 
 [[files]]
+file = "mods/dynamic-hammers.pw.toml"
+hash = "139457bdfe09d89d51e72be2950204721cb5ddf0b3ea54f505788030edfb57fe"
+metafile = true
+
+[[files]]
 file = "mods/dynamiclightsreforged-1.18.2_v1.3.3.jar"
 hash = "6443ac136868b0c56036efd2572cc3686429ad676c23c95ff8237fc031245c15"
 
@@ -21835,7 +21848,7 @@ hash = "2e5800269e07ffc0ded6046d637de6b2b91de61838024c54eb3b2ee67394be8a"
 
 [[files]]
 file = "mods/the_vault-1.18.2-3.21.78.jar"
-hash = "d662afb5bdb4e720f6aad52920a4659aee14ef3c5542f1316df818555dc15928"
+hash = "424c79c9240853e602d35a9ac88cba35762708198c72cc9a4e88c0dbb8c2d735"
 
 [[files]]
 file = "mods/thermal_expansion-1.18.2-9.2.2.24.jar"
@@ -21905,7 +21918,7 @@ hash = "1d7f872ace9dfe882d846f2fd31a4a7705214178f7ae03a83676203b369492c6"
 
 [[files]]
 file = "mods/vh-accelerator.pw.toml"
-hash = "773e9061249d0a4668879f9e5a81b267656fc9ab4ceffe6339c63077157d7ca4"
+hash = "07b51deb686595a68266ed3a45d694efb5ea4050123f521eba9255daed6e6e90"
 metafile = true
 
 [[files]]

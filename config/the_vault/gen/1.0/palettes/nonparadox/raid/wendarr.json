@@ -12,21 +12,21 @@
       "type": "weighted_target",
       "target": "minecraft:stone_brick_stairs",
       "output": {
-        "design_decor:ochrum_castel_tile_stairs": 1
+        "create:cut_ochrum_brick_stairs": 1
       }
     },
     {
       "type": "weighted_target",
       "target": "minecraft:stone_brick_slab",
       "output": {
-        "design_decor:ochrum_castel_tile_slab": 1
+        "create:cut_ochrum_brick_slab": 1
       }
     },
     {
       "type": "weighted_target",
       "target": "minecraft:stone_brick_wall",
       "output": {
-        "design_decor:ochrum_castel_tile_wall": 1
+        "create:cut_ochrum_brick_wall": 1
       }
     },
     {
@@ -122,21 +122,21 @@
       "type": "weighted_target",
       "target": "minecraft:stone_brick_stairs",
       "output": {
-        "design_decor:ochrum_castel_tile_stairs": 1
+        "create:cut_ochrum_brick_stairs": 1
       }
     },
     {
       "type": "weighted_target",
       "target": "minecraft:stone_brick_slab",
       "output": {
-        "design_decor:ochrum_castel_tile_slab": 1
+        "create:cut_ochrum_brick_slab": 1
       }
     },
     {
       "type": "weighted_target",
       "target": "minecraft:stone_brick_wall",
       "output": {
-        "design_decor:ochrum_castel_tile_wall": 1
+        "create:cut_ochrum_brick_wall": 1
       }
     },
     {
