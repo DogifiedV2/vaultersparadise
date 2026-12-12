@@ -1,13 +1,9 @@
 name = "Vault Render Optimization"
-filename = "vault_render_optimization.0.5.2.jar"
-side = "both"
+filename = "vault_render_optimization.2.1.0.jar"
+side = "client"
 
+# Direct URL for unsup (CurseForge file 10224481).
 [download]
-hash-format = "sha1"
-hash = "3e8a3b4aa161e534d484471bc34cf3a1f9f1dc20"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 9058701
-project-id = 1637635
+url = "https://mediafilez.forgecdn.net/files/10224/481/vault_render_optimization.2.1.0.jar"
+hash-format = "sha256"
+hash = "88f83a1c84892d3e085573d02db5dc9555f59896dac7ccc13d97340b831f09a0"
