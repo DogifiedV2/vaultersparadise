@@ -784,6 +784,34 @@
           "icon": "the_vault:gui/modifiers/stronk",
           "descriptionFormatted": "+%d%% Damage"
         }
+      },
+      "the_vault:chaos_heavy": {
+        "properties": {
+          "type": "gravity_additive_percentile",
+          "amount": 0.25,
+          "attributeStackingStrategy": "STACK"
+        },
+        "display": {
+          "name": "Heavy",
+          "color": "#bc2525",
+          "description": "+25% Gravity: you jump lower",
+          "descriptionFormatted": "+%d%% Gravity: you jump lower",
+          "icon": "the_vault:gui/modifiers/jupiter_gravity"
+        }
+      },
+      "the_vault:chaos_tempo_players": {
+        "properties": {
+          "type": "speed_additive_percentile",
+          "amount": 0.15,
+          "attributeStackingStrategy": "STACK"
+        },
+        "display": {
+          "name": "Tempo",
+          "color": "#bc2525",
+          "description": "+15% Movement Speed",
+          "descriptionFormatted": "+%d%% Movement Speed",
+          "icon": "the_vault:gui/modifiers/speed"
+        }
       }
     },
     "the_vault:modifier_type/player_durability_damage": {
@@ -2539,6 +2567,51 @@
           "description": "+10% Champion Chance, Champions deal +25% damage",
           "descriptionFormatted": "+10% Champion Chance, Champions deal +25% damage",
           "icon": "the_vault:gui/modifiers/champions_abode"
+        }
+      },
+      "the_vault:challenge_rules": {
+        "properties": {
+          "children": {
+            "the_vault:no_companion": 1,
+            "the_vault:rotten": 1,
+            "the_vault:no_temporal": 1
+          }
+        },
+        "display": {
+          "name": "Challenge",
+          "color": "#FFB347",
+          "description": "This vault is a challenge: no companions, Vault Fruit does not extend time and temporal modifiers can't be used.",
+          "icon": "the_vault:gui/modifiers/challenging"
+        }
+      },
+      "the_vault:chaos_scattered": {
+        "properties": {
+          "children": {
+            "the_vault:wooden_cascade": 2,
+            "the_vault:gilded_cascade": 2,
+            "the_vault:living_cascade": 2,
+            "the_vault:ornate_cascade": 2
+          }
+        },
+        "display": {
+          "name": "Scattered",
+          "color": "#bbf333",
+          "description": "+50% Chests",
+          "icon": "the_vault:gui/modifiers/chaotic"
+        }
+      },
+      "the_vault:chaos_tempo": {
+        "properties": {
+          "children": {
+            "the_vault:chaos_tempo_players": 1,
+            "the_vault:chaos_tempo_mobs": 1
+          }
+        },
+        "display": {
+          "name": "Tempo",
+          "color": "#bc2525",
+          "description": "You and the mobs move 15% faster",
+          "icon": "the_vault:gui/modifiers/speed"
         }
       }
     },
@@ -5147,6 +5220,20 @@
           "descriptionFormatted": "+%d%% Mob Speed",
           "icon": "the_vault:gui/modifiers/rapid_mobs"
         }
+      },
+      "the_vault:chaos_tempo_mobs": {
+        "properties": {
+          "type": "speed_additive_percentile",
+          "amount": 0.15,
+          "attributeStackingStrategy": "STACK"
+        },
+        "display": {
+          "name": "Tempo",
+          "color": "#bc2525",
+          "description": "+15% Mob Speed",
+          "descriptionFormatted": "+%d%% Mob Speed",
+          "icon": "the_vault:gui/modifiers/speed"
+        }
       }
     },
     "the_vault:modifier_type/mob_curse_on_hit": {
@@ -6215,6 +6302,52 @@
           "description": "Champions deal +25% damage",
           "descriptionFormatted": "Champions deal +25% damage",
           "icon": "the_vault:gui/modifiers/champions_abode"
+        }
+      }
+    },
+    "the_vault:modifier_type/no_temporal": {
+      "the_vault:no_temporal": {
+        "properties": {},
+        "display": {
+          "name": "Temporal Lock",
+          "color": "#5FB8D8",
+          "description": "Temporal modifiers don't work in this vault.",
+          "icon": "the_vault:gui/modifiers/no_temporal"
+        }
+      }
+    },
+    "the_vault:modifier_type/player_friction": {
+      "the_vault:chaos_friction": {
+        "properties": {
+          "floorFriction": 0.98
+        },
+        "display": {
+          "name": "Friction",
+          "color": "#bc2525",
+          "description": "Every floor is as slippery as ice",
+          "icon": "the_vault:gui/modifiers/chaos_friction"
+        }
+      }
+    },
+    "the_vault:modifier_type/bingo_progress_reset": {
+      "the_vault:stumble": {
+        "properties": {},
+        "display": {
+          "name": "Stumble",
+          "color": "#a996ca",
+          "description": "The board remembers every step... and every misstep.",
+          "icon": "the_vault:gui/modifiers/stumble"
+        }
+      }
+    },
+    "the_vault:modifier_type/player_no_abilities": {
+      "the_vault:no_abilities": {
+        "properties": {},
+        "display": {
+          "name": "No Abilities",
+          "color": "#6E8BB8",
+          "description": "Abilities can't be used in this vault.",
+          "icon": "the_vault:gui/modifiers/ability_break"
         }
       }
     }
