@@ -3421,12 +3421,8 @@ file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/ke
 hash = "52873f96515131075996c02482dce6cf70f9c1d19aff454bde59c482b8180a3f"
 
 [[files]]
-file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/krampus/draw.png"
-hash = "1240cc111d502e569596c2af2c30b349916427c12ca0541945533c88c9bb87a6"
-
-[[files]]
-file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/krampus/foundry.png"
-hash = "97ecb5b508cf41116a103be70fab74aac69fa66cb71f9c0f91bab0efaac6dc2d"
+file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/krampus/krampus_vfx.png"
+hash = "9a781e82b0feb6c9511efd07e8b128269d96cfd604a79212aa534118dde6ba86"
 
 [[files]]
 file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/live_wire/live_wire_vfx.png"
@@ -13486,11 +13482,11 @@ hash = "03f326572b544f4d854196bf20808326c64aef91a3082a4de61b5810c45a3868"
 
 [[files]]
 file = "config/the_vault/gen/1.0/structures/vault/starts/krampus_last_hearth.nbt"
-hash = "3bc0b323600af4c8bec77a100c2133ae0891d400bb650a15e8d497b2e6e5b2bc"
+hash = "26b7b2d55ee5922c825f762e1614cb2a6c56b3d51e4a294ae7415ad779aeea43"
 
 [[files]]
 file = "config/the_vault/gen/1.0/structures/vault/starts/krampus_last_hearth_exit.nbt"
-hash = "ad4f677062478b0f953043e03badc4f621a6dff88cb1b3776f5f062a50bffb6b"
+hash = "ef1840a100de7b6916e55f9a332e4f8c5753fdfb1a92337119eecb367945f0a9"
 
 [[files]]
 file = "config/the_vault/gen/1.0/structures/vault/starts/personal_vault_start1.nbt"
@@ -17774,7 +17770,7 @@ hash = "f0d326ffb1373f8eb8dea01f397da8185a7e4122820b6e2c52aad1900fff05f4"
 
 [[files]]
 file = "config/the_vault/gen/1.0/themes/classic_vault_krampus_last_hearth.json"
-hash = "36d1bd8f35e05293b28ac19095bdc039e772a804f5f58e3c329b3d728cae2944"
+hash = "9152919dbac3eeb90a9a949b9ce4f52424bac639e9f153a593f0825869ec611d"
 
 [[files]]
 file = "config/the_vault/gen/1.0/themes/classic_vault_lantern_court.json"
@@ -21884,7 +21880,7 @@ hash = "2e5800269e07ffc0ded6046d637de6b2b91de61838024c54eb3b2ee67394be8a"
 
 [[files]]
 file = "mods/the_vault-1.18.2-3.21.79.jar"
-hash = "b3265eec3ec82a01a16eca177a0fb5eae323e9af900b5b426bd486b7739b2c6b"
+hash = "1f3dc2d3b2eea0c83f6e203894a538c72a4bd1d79e4b4906aef1869230eb857f"
 
 [[files]]
 file = "mods/thermal_expansion-1.18.2-9.2.2.24.jar"
