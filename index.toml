@@ -3421,6 +3421,14 @@ file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/ke
 hash = "52873f96515131075996c02482dce6cf70f9c1d19aff454bde59c482b8180a3f"
 
 [[files]]
+file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/krampus/draw.png"
+hash = "1240cc111d502e569596c2af2c30b349916427c12ca0541945533c88c9bb87a6"
+
+[[files]]
+file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/krampus/foundry.png"
+hash = "97ecb5b508cf41116a103be70fab74aac69fa66cb71f9c0f91bab0efaac6dc2d"
+
+[[files]]
 file = "config/openloader/resources/vault_assets/assets/the_vault/textures/fx/live_wire/live_wire_vfx.png"
 hash = "988e359ceb6a5a71875b44ce9175b1ca9b5b9a23dfd2fe07afa336b971da3d36"
 
@@ -4126,7 +4134,7 @@ hash = "e3cc18f36f5e12cb3fa0733ec8d80e56f1711089e588e02fb2b551a1b8c53e57"
 
 [[files]]
 file = "config/the_vault/entity_groups.json"
-hash = "15751e87e8d318786ea14476151a2e355465cfcdeefb6594ceb0f1b54951d0cd"
+hash = "d0669ba4f27948eae90dd4ee0d96edea89de5c0cb027a84a90991ca6231054d4"
 
 [[files]]
 file = "config/the_vault/entity_hitbox_offsets.json"
@@ -5183,6 +5191,10 @@ hash = "d0afcbee4eaa4b38f30332a88519a84db40ccd57d51b6025e10f56dfba7acb14"
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/hellish_sand.json"
 hash = "712346ab7c08b52160c21964ee17fb4d45d24bdf25307428caf6ad2beb971986"
+
+[[files]]
+file = "config/the_vault/gen/1.0/loot_tables/krampus.json"
+hash = "364b37738032a28a72829f4d2192b70bd9353c9ee8dddfc5b70c2785f995d6ac"
 
 [[files]]
 file = "config/the_vault/gen/1.0/loot_tables/living_chest_0.json"
@@ -13473,6 +13485,14 @@ file = "config/the_vault/gen/1.0/structures/vault/starts/idona_titans_heart_exit
 hash = "03f326572b544f4d854196bf20808326c64aef91a3082a4de61b5810c45a3868"
 
 [[files]]
+file = "config/the_vault/gen/1.0/structures/vault/starts/krampus_last_hearth.nbt"
+hash = "3bc0b323600af4c8bec77a100c2133ae0891d400bb650a15e8d497b2e6e5b2bc"
+
+[[files]]
+file = "config/the_vault/gen/1.0/structures/vault/starts/krampus_last_hearth_exit.nbt"
+hash = "ad4f677062478b0f953043e03badc4f621a6dff88cb1b3776f5f062a50bffb6b"
+
+[[files]]
 file = "config/the_vault/gen/1.0/structures/vault/starts/personal_vault_start1.nbt"
 hash = "1a4758ca5b0005143e87e1b77a9ced03f4a51b9ecf52487c112ea84454089b59"
 
@@ -17753,6 +17773,10 @@ file = "config/the_vault/gen/1.0/themes/classic_vault_intermediary.json"
 hash = "f0d326ffb1373f8eb8dea01f397da8185a7e4122820b6e2c52aad1900fff05f4"
 
 [[files]]
+file = "config/the_vault/gen/1.0/themes/classic_vault_krampus_last_hearth.json"
+hash = "36d1bd8f35e05293b28ac19095bdc039e772a804f5f58e3c329b3d728cae2944"
+
+[[files]]
 file = "config/the_vault/gen/1.0/themes/classic_vault_lantern_court.json"
 hash = "cb5d0f45e8f7c341a4fc0216e50fa7713f24e29aa9a606ff30ba4d06f755ec00"
 
@@ -21860,7 +21884,7 @@ hash = "2e5800269e07ffc0ded6046d637de6b2b91de61838024c54eb3b2ee67394be8a"
 
 [[files]]
 file = "mods/the_vault-1.18.2-3.21.79.jar"
-hash = "80132acc0608dea6d5395d0c245958da77473c8ff1e46892becfd36081be75b4"
+hash = "b3265eec3ec82a01a16eca177a0fb5eae323e9af900b5b426bd486b7739b2c6b"
 
 [[files]]
 file = "mods/thermal_expansion-1.18.2-9.2.2.24.jar"
