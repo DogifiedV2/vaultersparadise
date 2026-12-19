@@ -9612,6 +9612,14 @@
       }
     },
     {
+      "id": "the_vault:vault/rooms/challenge/temple_legacy1",
+      "name": "Temple Legacy 1",
+      "1.0": {
+        "type": "structure",
+        "path": "config/the_vault/gen/1.0/structures/vault/rooms/omega/temple_legacy1.nbt"
+      }
+    },
+    {
       "id": "the_vault:vault/decor/factory/bucket_loot1",
       "name": "Bucket Loot 1",
       "1.0": {
