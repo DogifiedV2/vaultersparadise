@@ -3,7 +3,18 @@
     "weight": 1,
     "value": {
       "template": "the_vault:vault/rooms/challenge/temple1",
-      "palettes": [ "the_vault:temple/base" ]
+      "palettes": [
+        "the_vault:temple/base"
+      ]
+    }
+  },
+  {
+    "weight": 1,
+    "value": {
+      "template": "the_vault:vault/rooms/challenge/temple_legacy1",
+      "palettes": [
+        "the_vault:temple/legacy"
+      ]
     }
   }
 ]

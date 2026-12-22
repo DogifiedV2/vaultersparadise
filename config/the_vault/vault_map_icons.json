@@ -95,7 +95,8 @@
       "the_vault:vault/rooms/raw/end1"
     ],
     "the_vault:gui/map/temple": [
-      "the_vault:vault/rooms/challenge/temple1"
+      "the_vault:vault/rooms/challenge/temple1",
+      "the_vault:vault/rooms/challenge/temple_legacy1"
     ],
     "the_vault:gui/map/memory": [
       "the_vault:vault/rooms/challenge/memory1"
